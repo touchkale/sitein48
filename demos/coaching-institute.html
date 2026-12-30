@@ -1,0 +1,1798 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aarohan Career Academy — SSC, Banking &amp; MPPSC Coaching in Indore</title>
+<meta name="description" content="Aarohan Career Academy is a fictional small-batch SSC, Banking and MPPSC coaching institute in Vijay Nagar, Indore, presented as a sample demo website by SiteIn48.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aarohan Career Academy — SSC, Banking &amp; MPPSC Coaching in Indore">
+<meta property="og:description" content="Small-batch SSC, Banking and MPPSC coaching in Vijay Nagar, Indore. A sample demo website built by SiteIn48.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Aarohan Career Academy — SSC, Banking &amp; MPPSC Coaching in Indore">
+<meta name="twitter:description" content="Small-batch SSC, Banking and MPPSC coaching in Vijay Nagar, Indore. A sample demo website built by SiteIn48.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#141b3d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23141b3d'/%3E%3Cpath d='M11 36V28h7v-6h7v-6h8' fill='none' stroke='%23fbf6ec' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M11 36h26' stroke='%23f5a524' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='36' cy='14' r='4' fill='%23f5a524'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* ============ TOKENS & RESET ============ */
+:root{
+  --ink:#141b3d; --ink-deep:#0c1230; --ink-soft:#1e2857;
+  --marigold:#f5a524; --marigold-2:#ffc45c; --marigold-deep:#c57a0b;
+  --rust:#9a4a00;
+  --cream:#fbf6ec; --paper:#fffdf8; --paper-2:#f2e8d2;
+  --line:rgba(20,27,61,.13); --line-strong:rgba(20,27,61,.26);
+  --muted:#5b6178; --green:#1c8a5a; --red:#a32c1e;
+  --focus:#a85700;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-size:1rem;line-height:1.62;color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
+body.menu-open{overflow:hidden}
+h1,h2,h3,h4,p,dl,dd,figure,blockquote,address{margin:0}
+address{font-style:normal}
+ul,ol{margin:0;padding:0;list-style:none}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+svg{display:block;max-width:100%}
+[hidden]{display:none!important}
+::selection{background:var(--marigold);color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+.dark{--focus:#ffc45c}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:fixed;left:14px;top:-90px;z-index:300;background:var(--ink);color:var(--cream);padding:12px 18px;border-radius:10px;font-weight:700;font-size:.9rem;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.skip-link:focus{top:14px}
+.icon{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.container{width:min(1180px,calc(100% - 48px));margin-inline:auto}
+
+/* ============ TOP RIBBON ============ */
+.ribbon{background:var(--ink-deep);color:var(--marigold-2);font-family:var(--mono);font-size:clamp(.62rem,1.5vw,.7rem);font-weight:700;letter-spacing:.15em;text-transform:uppercase;text-align:center;padding:8px 12px;line-height:1.45;position:relative;z-index:110}
+.ribbon .dot{color:rgba(251,246,236,.45);margin:0 .35em}
+
+/* ============ HEADER / NAV ============ */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(251,246,236,.94);-webkit-backdrop-filter:blur(14px) saturate(1.25);backdrop-filter:blur(14px) saturate(1.25);border-bottom:1px solid var(--line);transition:box-shadow .25s,background .25s}
+.site-header.scrolled{background:rgba(251,246,236,.985);box-shadow:0 16px 32px -24px rgba(20,27,61,.5)}
+.nav-bar{display:flex;align-items:center;gap:22px;min-height:74px}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;flex:none;border-radius:10px}
+.brand svg{width:42px;height:42px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1}
+.brand-name{font-family:var(--serif);font-size:1.45rem;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.brand-sub{font-size:.57rem;font-weight:750;letter-spacing:.17em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+.nav-desktop{margin-left:auto}
+.nav-desktop ul{display:flex;align-items:center;gap:18px}
+.nav-desktop a:not(.btn){position:relative;display:inline-block;padding:8px 2px;font-size:.84rem;font-weight:650;color:var(--ink);text-decoration:none;white-space:nowrap}
+.nav-desktop a:not(.btn)::after{content:"";position:absolute;left:2px;right:2px;bottom:3px;height:2px;border-radius:2px;background:var(--marigold);transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease)}
+.nav-desktop a:not(.btn):hover::after,.nav-desktop a:not(.btn):focus-visible::after{transform:scaleX(1)}
+.header-actions{display:flex;align-items:center;gap:9px;flex:none}
+.cta-short{display:none}
+.menu-btn{display:none;width:42px;height:42px;padding:0;border:1.5px solid var(--line-strong);border-radius:11px;background:transparent;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;transition:background .2s,border-color .2s}
+.menu-btn:hover{background:rgba(20,27,61,.05);border-color:var(--ink)}
+.menu-btn .bar{display:block;width:18px;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s var(--ease),opacity .2s}
+.menu-btn[aria-expanded="true"] .bar:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] .bar:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] .bar:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-panel{display:none}
+
+/* ============ BUTTONS ============ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;border-radius:12px;border:1.5px solid transparent;font-family:var(--sans);font-weight:750;font-size:.92rem;line-height:1.2;letter-spacing:.005em;text-align:center;text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .2s var(--ease),box-shadow .2s var(--ease),background-color .2s,border-color .2s,color .2s}
+.btn .icon{width:18px;height:18px;transition:transform .2s var(--ease)}
+.btn:hover .icon{transform:translateX(3px)}
+.btn-primary{background:var(--marigold);color:var(--ink);border-color:var(--marigold);box-shadow:4px 4px 0 var(--ink)}
+.btn-primary:hover{background:var(--marigold-2);transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn-primary:active{transform:translate(0,0);box-shadow:2px 2px 0 var(--ink)}
+.btn-ghost{background:transparent;color:var(--cream);border-color:rgba(251,246,236,.36)}
+.btn-ghost:hover{background:rgba(251,246,236,.09);border-color:var(--cream);transform:translateY(-2px)}
+.btn-outline{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn-outline:hover{background:var(--ink);color:var(--cream);transform:translateY(-2px)}
+.btn-ink{background:var(--ink);color:var(--cream);border-color:var(--ink);box-shadow:4px 4px 0 var(--marigold)}
+.btn-ink .icon{color:var(--marigold-2)}
+.btn-ink:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--marigold)}
+.btn-ink:active{transform:translate(0,0);box-shadow:2px 2px 0 var(--marigold)}
+.btn-sm{padding:10px 14px;font-size:.8rem;border-radius:10px;gap:7px;box-shadow:2px 2px 0 var(--ink)}
+.btn-sm .icon{width:15px;height:15px}
+.btn-sm:hover{box-shadow:4px 4px 0 var(--ink)}
+
+/* ============ REVEAL ON SCROLL ============ */
+.reveal{opacity:1;transform:none;transition:opacity .62s var(--ease),transform .62s var(--ease);transition-delay:var(--d,0ms)}
+.reveal.pre{opacity:0;transform:translateY(22px);transition:none}
+.reveal.pre.in{opacity:1;transform:none;transition:opacity .62s var(--ease),transform .62s var(--ease);transition-delay:var(--d,0ms)}
+
+/* ============ SHARED SECTION TYPOGRAPHY ============ */
+.section{position:relative;padding:clamp(66px,8vw,104px) 0}
+.section-head{margin-bottom:clamp(34px,4.5vw,54px)}
+.eyebrow{display:inline-flex;align-items:center;gap:11px;margin-bottom:18px;font-family:var(--mono);font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--rust)}
+.eyebrow .num{display:inline-grid;place-items:center;min-width:29px;height:24px;padding:0 6px;border:1.2px solid currentColor;border-radius:6px;font-size:.63rem;letter-spacing:.04em}
+.eyebrow .line{width:28px;height:1.5px;background:currentColor;opacity:.65}
+.dark .eyebrow{color:var(--marigold)}
+.heading-row{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(22px,4vw,56px);align-items:end}
+.section h2{font-family:var(--serif);font-size:clamp(2rem,3.55vw,3.15rem);font-weight:700;line-height:1.06;letter-spacing:-.025em;text-wrap:balance}
+.section h2 em{font-style:italic;color:var(--rust);text-decoration:underline;text-decoration-color:rgba(245,165,36,.62);text-decoration-thickness:.13em;text-underline-offset:.06em;text-decoration-skip-ink:none}
+.dark h2 em{color:var(--marigold);text-decoration-color:rgba(251,246,236,.34)}
+.section-intro{max-width:46ch;padding-bottom:4px;font-size:1rem;line-height:1.68;color:var(--muted)}
+.dark .section-intro{color:rgba(251,246,236,.72)}
+.sample-flag{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:7px 12px;border:1px dashed rgba(20,27,61,.42);border-radius:8px;background:rgba(251,246,236,.62);font-family:var(--mono);font-size:.62rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--ink);line-height:1.4}
+.sample-flag::before{content:"";flex:none;width:7px;height:7px;border-radius:2px;background:var(--marigold);transform:rotate(45deg)}
+
+/* ============ HERO ============ */
+.hero{--focus:#ffc45c;position:relative;isolation:isolate;overflow:hidden;background:var(--ink);color:var(--cream)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(58% 70% at 86% 16%,rgba(245,165,36,.17),transparent 62%),radial-gradient(46% 56% at 0% 100%,rgba(38,53,116,.55),transparent 72%),var(--ink)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.6;background-image:linear-gradient(rgba(251,246,236,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(251,246,236,.045) 1px,transparent 1px);background-size:100% 44px,64px 44px;-webkit-mask-image:linear-gradient(to bottom,rgba(0,0,0,.95),transparent 94%);mask-image:linear-gradient(to bottom,rgba(0,0,0,.95),transparent 94%)}
+.hero-inner{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(32px,5vw,70px);align-items:center;padding:clamp(50px,6.2vw,92px) 0 clamp(62px,7vw,104px)}
+@keyframes heroRise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hero-copy > *{animation:heroRise .36s var(--ease) both}
+.hero-copy > :nth-child(1){animation-delay:.02s}
+.hero-copy > :nth-child(2){animation-delay:.06s}
+.hero-copy > :nth-child(3){animation-delay:.1s}
+.hero-copy > :nth-child(4){animation-delay:.14s}
+.hero-copy > :nth-child(5){animation-delay:.18s}
+.hero-art{animation:heroRise .42s .12s var(--ease) both;width:100%;max-width:440px;justify-self:end}
+.kicker{display:inline-flex;align-items:center;flex-wrap:wrap;gap:7px 10px;margin-bottom:22px;padding:8px 13px;border:1px solid rgba(245,165,36,.36);border-radius:999px;background:rgba(245,165,36,.09);font-family:var(--mono);font-size:.68rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;line-height:1.55;color:var(--marigold-2)}
+.kicker .dot{flex:none;width:7px;height:7px;border-radius:50%;background:var(--marigold);box-shadow:0 0 0 4px rgba(245,165,36,.18)}
+.hero h1{font-family:var(--serif);font-size:clamp(2.32rem,4.8vw + 1rem,4.3rem);font-weight:700;line-height:1.02;letter-spacing:-.028em;text-wrap:balance;margin-bottom:22px}
+.hero h1 .line{display:block}
+.hero h1 em{font-style:italic;color:var(--marigold)}
+.hero-lead{max-width:55ch;margin-bottom:30px;font-size:clamp(1rem,1.2vw,1.1rem);line-height:1.66;color:rgba(251,246,236,.79)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.trust-chips{display:flex;flex-wrap:wrap;gap:8px 10px}
+.trust-chips li{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border:1px solid rgba(251,246,236,.15);border-radius:999px;background:rgba(251,246,236,.06);font-size:.79rem;font-weight:600;line-height:1.35;color:rgba(251,246,236,.88)}
+.trust-chips .icon{width:13px;height:13px;color:var(--marigold);stroke-width:2.4}
+
+/* demo pass ticket */
+.pass-wrap{position:relative}
+.pass{position:relative;isolation:isolate;padding:23px 26px 0;border-radius:16px;background:var(--cream);color:var(--ink);transform:rotate(-1.6deg);box-shadow:12px 12px 0 var(--marigold),0 36px 60px -26px rgba(0,0,0,.6)}
+.pass-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}
+.pass-brand span{display:block;font-family:var(--mono);font-size:.66rem;font-weight:700;letter-spacing:.15em;line-height:1.55;text-transform:uppercase}
+.pass-brand span + span{font-size:.56rem;font-weight:600;letter-spacing:.12em;color:var(--muted)}
+.pass-tag{flex:none;padding:5px 9px;border:1.5px solid var(--ink);border-radius:999px;font-family:var(--mono);font-size:.55rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;line-height:1.2;white-space:nowrap;transform:rotate(2deg)}
+.pass-kicker{margin-bottom:9px;font-family:var(--mono);font-size:.64rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--rust)}
+.pass-title{margin-bottom:22px;font-family:var(--serif);font-size:clamp(1.8rem,2.5vw,2.3rem);font-weight:700;line-height:1.06;letter-spacing:-.02em;text-wrap:balance}
+.pass-title em{font-style:italic;color:var(--rust)}
+.pass-meta{display:grid;grid-template-columns:1.25fr 1.25fr .6fr;gap:12px;margin-bottom:22px;padding-top:17px;border-top:1px solid var(--line)}
+.pass-meta dt{margin-bottom:3px;font-family:var(--mono);font-size:.57rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--muted)}
+.pass-meta dd{font-size:.82rem;font-weight:700;line-height:1.38}
+.pass-stub{position:relative;display:flex;align-items:center;justify-content:space-between;gap:14px;margin:0 -26px;padding:15px 26px;border-top:2px dashed rgba(20,27,61,.22);border-radius:0 0 16px 16px;background:rgba(20,27,61,.04)}
+.pass-stub::before,.pass-stub::after{content:"";position:absolute;top:-14px;width:26px;height:26px;border-radius:50%;background:var(--ink)}
+.pass-stub::before{left:-13px}
+.pass-stub::after{right:-13px}
+.barcode{width:148px;height:30px;opacity:.86;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 7px,transparent 7px 10px,var(--ink) 10px 11px,transparent 11px 14px,var(--ink) 14px 17px,transparent 17px 18px)}
+.pass-no{font-family:var(--mono);font-size:.6rem;font-weight:700;letter-spacing:.09em;color:var(--muted);white-space:nowrap}
+.hero-note{display:flex;align-items:flex-start;gap:14px;max-width:440px;margin-top:38px;padding:15px 17px;border:1px solid rgba(251,246,236,.15);border-radius:14px;background:rgba(251,246,236,.065)}
+.badge-24{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--marigold);color:var(--ink);font-family:var(--serif);font-size:1.32rem;font-weight:700;line-height:1}
+.hero-note p{font-size:.85rem;line-height:1.52;color:rgba(251,246,236,.78)}
+.hero-note strong{color:var(--cream);font-weight:750}
+
+/* ============ STATS STRIP ============ */
+.stats{position:relative;overflow:hidden;background:var(--marigold);color:var(--ink);border-bottom:1px solid rgba(20,27,61,.2)}
+.stats::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0,transparent 59px,rgba(20,27,61,.055) 59px,rgba(20,27,61,.055) 60px);pointer-events:none}
+.stats-grid{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:26px 0}
+.stat{display:flex;flex-direction:column;gap:4px;padding:6px 26px;border-left:1px solid rgba(20,27,61,.23)}
+.stat:first-child{padding-left:0;border-left:0}
+.stat:last-child{padding-right:0}
+.stat-num{font-family:var(--serif);font-size:clamp(2.1rem,3vw,3rem);font-weight:700;line-height:1;letter-spacing:-.03em}
+.stat-label{max-width:22ch;font-size:.83rem;font-weight:650;line-height:1.38;color:rgba(20,27,61,.84)}
+
+/* ============ WHY ============ */
+.why{background:var(--cream);overflow:hidden}
+.why::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to bottom,transparent 0,transparent 39px,rgba(20,27,61,.04) 39px,rgba(20,27,61,.04) 40px);-webkit-mask-image:linear-gradient(to bottom,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 12%,#000 88%,transparent);pointer-events:none}
+.why .container{position:relative}
+.why-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}
+.why-card{grid-column:span 6;position:relative;overflow:hidden;padding:29px 30px;border:1px solid var(--line-strong);border-radius:18px;background:var(--paper);transition:transform .25s var(--ease),box-shadow .25s var(--ease),border-color .25s}
+.why-card:hover{transform:translateY(-3px);border-color:var(--ink);box-shadow:7px 7px 0 var(--ink)}
+.why-card.span-7{grid-column:span 7}
+.why-card.span-5{grid-column:span 5}
+.why-card.card-ink{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.why-card.card-ink:hover{box-shadow:7px 7px 0 var(--marigold)}
+.why-feature{display:grid;grid-template-columns:minmax(0,1.25fr) auto;gap:24px;align-items:end}
+.why-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
+.card-icon{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:rgba(245,165,36,.2);color:var(--ink)}
+.card-icon .icon{width:24px;height:24px}
+.card-tag{font-family:var(--mono);font-size:.6rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--rust);text-align:right;line-height:1.5}
+.card-ink .card-tag{color:var(--marigold-2)}
+.why-card h3{margin-bottom:10px;font-family:var(--serif);font-size:clamp(1.4rem,1.9vw,1.62rem);font-weight:700;line-height:1.14;letter-spacing:-.015em;text-wrap:balance}
+.why-feature h3{font-size:clamp(1.7rem,2.35vw,2.2rem);line-height:1.08;letter-spacing:-.02em}
+.why-card p{font-size:.93rem;line-height:1.64;color:var(--muted)}
+.card-ink p{color:rgba(251,246,236,.75)}
+.seat-panel{display:flex;flex-direction:column;align-items:flex-end;gap:9px}
+.seat-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;width:150px}
+.seat-grid i{display:block;aspect-ratio:1;border-radius:4px;background:var(--marigold)}
+.seat-grid i:nth-child(4n){background:var(--marigold-2)}
+.seat-caption{font-family:var(--mono);font-size:.57rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--marigold-2);text-align:right;line-height:1.5}
+
+/* ============ COURSES ============ */
+.courses{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.courses-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.course-card{position:relative;display:flex;flex-direction:column;overflow:hidden;padding:28px 28px 24px;border:1.5px solid var(--line-strong);border-radius:18px;background:var(--cream);transition:transform .25s var(--ease),box-shadow .25s var(--ease),border-color .25s}
+.course-card::before{content:"";position:absolute;left:0;top:0;width:100%;height:5px;background:var(--marigold);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.course-card:hover{transform:translateY(-4px);border-color:var(--ink);box-shadow:8px 8px 0 var(--ink)}
+.course-card:hover::before{transform:scaleX(1)}
+.course-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.course-code{padding:5px 10px;border:1px solid rgba(245,165,36,.5);border-radius:6px;background:rgba(245,165,36,.16);font-family:var(--mono);font-size:.65rem;font-weight:700;letter-spacing:.11em;color:var(--rust);line-height:1.35}
+.course-seats{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:.62rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.course-seats::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--marigold)}
+.course-card h3{margin-bottom:12px;font-family:var(--serif);font-size:clamp(1.7rem,2.4vw,2.08rem);font-weight:700;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+.course-for{margin-bottom:16px;font-size:.92rem;line-height:1.62;color:var(--muted)}
+.course-for strong{color:var(--ink);font-weight:750}
+.course-facts{display:grid;grid-template-columns:1.25fr 1fr;gap:10px 18px;margin-bottom:16px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.course-facts dt{margin-bottom:2px;font-family:var(--mono);font-size:.57rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.course-facts dd{font-size:.85rem;font-weight:650;line-height:1.42}
+.mini-label{margin-bottom:8px;font-family:var(--mono);font-size:.57rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.course-includes{display:flex;flex-direction:column;gap:7px;margin-bottom:18px}
+.course-includes li{display:flex;align-items:flex-start;gap:9px;font-size:.87rem;line-height:1.5}
+.course-includes li::before{content:"";flex:none;width:10px;height:6px;margin:6px 3px 0 2px;border-left:2px solid var(--rust);border-bottom:2px solid var(--rust);transform:rotate(-45deg)}
+.course-outcome{margin-bottom:20px;padding:12px 14px;border-left:3px solid var(--marigold);border-radius:0 10px 10px 0;background:rgba(245,165,36,.14);font-size:.87rem;line-height:1.54}
+.course-outcome strong{display:block;margin-bottom:3px;font-family:var(--mono);font-size:.58rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--rust)}
+.course-link{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding:12px 14px;border:1.5px solid var(--ink);border-radius:10px;background:transparent;font-size:.87rem;font-weight:750;color:var(--ink);text-decoration:none;transition:background .2s,color .2s}
+.course-link .icon{width:17px;height:17px;transition:transform .2s var(--ease)}
+.course-link:hover{background:var(--ink);color:var(--cream)}
+.course-link:hover .icon{transform:translateX(3px)}
+.course-help{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;margin-top:24px;padding:18px 22px;border:1.5px dashed var(--line-strong);border-radius:14px;background:var(--paper)}
+.course-help p{font-size:.92rem;line-height:1.55;color:var(--muted)}
+.course-help strong{color:var(--ink)}
+.course-help a{display:inline-flex;align-items:center;gap:7px;font-size:.88rem;font-weight:750;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--marigold);padding-bottom:2px;white-space:nowrap}
+.course-help a .icon{width:16px;height:16px}
+.course-help a:hover{color:var(--rust)}
+
+/* ============ METHOD ============ */
+.method{background:var(--ink);color:var(--cream);overflow:hidden}
+.method::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(251,246,236,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(251,246,236,.035) 1px,transparent 1px);background-size:100% 44px,92px 44px;pointer-events:none}
+.method::after{content:"";position:absolute;left:-10%;bottom:-30%;width:60%;height:70%;background:radial-gradient(closest-side,rgba(245,165,36,.13),transparent);pointer-events:none}
+.method .container{position:relative;z-index:1}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(251,246,236,.18)}
+.step{display:flex;flex-direction:column;padding:26px 24px;border-right:1px solid rgba(251,246,236,.13)}
+.step:first-child{padding-left:0}
+.step:last-child{padding-right:0;border-right:0}
+.step-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:28px}
+.step-num{font-family:var(--serif);font-size:3rem;font-weight:700;line-height:.8;letter-spacing:-.04em;color:var(--marigold)}
+.step-icon{display:grid;place-items:center;width:44px;height:44px;border:1px solid rgba(251,246,236,.22);border-radius:12px;background:rgba(251,246,236,.045);color:var(--marigold-2)}
+.step-icon .icon{width:22px;height:22px}
+.step h3{margin-bottom:11px;font-family:var(--serif);font-size:1.42rem;font-weight:700;line-height:1.15;letter-spacing:-.01em}
+.step p{font-size:.91rem;line-height:1.64;color:rgba(251,246,236,.72)}
+.step-foot{margin-top:auto;padding-top:16px}
+.step .step-detail{display:inline-block;padding-top:9px;border-top:1px solid rgba(245,165,36,.35);font-family:var(--mono);font-size:.59rem;letter-spacing:.08em;text-transform:uppercase;line-height:1.5;color:var(--marigold-2)}
+.rhythm{display:grid;grid-template-columns:1.1fr repeat(4,minmax(0,1fr));margin-top:44px;border:1px solid rgba(251,246,236,.16);border-radius:16px;background:rgba(251,246,236,.035);overflow:hidden}
+.rhythm-title{display:flex;flex-direction:column;justify-content:center;gap:4px;padding:20px 22px;border-right:1px solid rgba(251,246,236,.12)}
+.rhythm-title span{font-family:var(--mono);font-size:.58rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--marigold-2)}
+.rhythm-title strong{font-family:var(--serif);font-size:1.24rem;font-weight:700;line-height:1.15}
+.rhythm-item{padding:20px 18px;border-right:1px solid rgba(251,246,236,.1)}
+.rhythm-item:last-child{border-right:0}
+.rhythm-item dt{margin-bottom:5px;font-family:var(--mono);font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--marigold-2)}
+.rhythm-item dd{font-size:.85rem;font-weight:650;line-height:1.38;color:var(--cream)}
+.rhythm-item small{display:block;margin-top:3px;font-size:.75rem;line-height:1.45;color:rgba(251,246,236,.58)}
+
+/* ============ RESULTS ============ */
+.results{background:var(--paper-2);overflow:hidden}
+.results::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to bottom,transparent 0,transparent 39px,rgba(20,27,61,.035) 39px,rgba(20,27,61,.035) 40px);pointer-events:none}
+.results .container{position:relative}
+.ledger{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:26px;padding:29px 34px;border-radius:20px;background:var(--ink);color:var(--cream);box-shadow:10px 10px 0 var(--marigold);overflow:hidden}
+.ledger-head{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px;margin-bottom:24px;padding-bottom:17px;border-bottom:1px solid rgba(251,246,236,.16);font-family:var(--mono);font-size:.61rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;line-height:1.5;color:var(--marigold-2)}
+.ledger-head span:last-child{color:rgba(251,246,236,.5);letter-spacing:.07em}
+.ledger-item{padding:0 26px;border-left:1px solid rgba(251,246,236,.14)}
+.ledger-item:nth-child(2){padding-left:0;border-left:0}
+.ledger-item:last-child{padding-right:0}
+.ledger-num{display:block;margin-bottom:8px;font-family:var(--serif);font-size:clamp(2.8rem,5vw,4.3rem);font-weight:700;line-height:.9;letter-spacing:-.03em;color:var(--marigold)}
+.ledger-label{display:block;max-width:21ch;font-size:.9rem;line-height:1.45;color:rgba(251,246,236,.8)}
+.ledger-foot{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;margin-top:24px;padding-top:15px;border-top:1px dashed rgba(251,246,236,.2);font-size:.79rem;line-height:1.5;color:rgba(251,246,236,.64)}
+.ledger-foot strong{color:var(--marigold-2);font-weight:700}
+.toppers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topper{display:flex;flex-direction:column;padding:24px;border:1px solid var(--line-strong);border-radius:18px;background:var(--paper)}
+.topper-top{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.avatar{flex:none;display:grid;place-items:center;width:58px;height:58px;border:2px solid var(--marigold);border-radius:50%;background:var(--ink);color:var(--marigold);font-family:var(--serif);font-size:1.32rem;font-weight:700;line-height:1;box-shadow:3px 3px 0 rgba(20,27,61,.16)}
+.topper-name{font-family:var(--serif);font-size:1.28rem;font-weight:700;line-height:1.15}
+.topper-place{margin-top:3px;font-size:.77rem;line-height:1.42;color:var(--muted)}
+.topper-result{align-self:flex-start;margin-bottom:14px;padding:7px 10px;border:1px solid rgba(245,165,36,.55);border-radius:7px;background:rgba(245,165,36,.24);font-size:.73rem;font-weight:750;line-height:1.4;color:var(--ink)}
+.topper-quote{margin-bottom:18px;font-size:.93rem;line-height:1.64;color:var(--muted)}
+.topper-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 8px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.topper-tag{font-family:var(--mono);font-size:.56rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--rust)}
+.topper-attempt{font-size:.73rem;font-weight:600;color:var(--muted)}
+.sample-foot{max-width:84ch;margin-top:18px;font-size:.81rem;line-height:1.65;color:var(--muted)}
+.sample-foot strong{color:var(--ink);font-weight:700}
+
+/* ============ FACULTY ============ */
+.faculty{background:var(--paper);border-top:1px solid var(--line)}
+.faculty-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.fac-card{display:flex;flex-direction:column;padding:26px;border:1px solid var(--line-strong);border-radius:18px;background:var(--cream);transition:transform .25s var(--ease),box-shadow .25s var(--ease),border-color .25s}
+.fac-card:hover{transform:translateY(-3px);border-color:var(--ink);box-shadow:7px 7px 0 var(--ink)}
+.fac-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:18px}
+.fac-avatar{display:grid;place-items:center;width:70px;height:70px;border:2px solid var(--ink);border-radius:50%;background:var(--marigold);color:var(--ink);font-family:var(--serif);font-size:1.55rem;font-weight:700;line-height:1;box-shadow:4px 4px 0 var(--ink)}
+.fac-no{font-family:var(--mono);font-size:.61rem;font-weight:700;letter-spacing:.1em;color:var(--muted)}
+.fac-card h3{margin-bottom:4px;font-family:var(--serif);font-size:1.52rem;font-weight:700;line-height:1.12;letter-spacing:-.015em}
+.fac-role{margin-bottom:6px;font-size:.79rem;font-weight:750;letter-spacing:.035em;line-height:1.45;color:var(--rust)}
+.fac-cred{margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid var(--line);font-size:.77rem;line-height:1.5;color:var(--muted)}
+.fac-bio{max-width:58ch;margin-bottom:18px;font-size:.91rem;line-height:1.64;color:var(--ink)}
+.fac-aside{margin-top:auto;padding-left:13px;border-left:2px solid var(--marigold);font-family:var(--serif);font-size:.84rem;font-style:italic;line-height:1.52;color:var(--muted)}
+
+/* ============ FEES ============ */
+.fees{background:var(--cream)}
+.table-wrap{overflow:hidden;border:1.5px solid var(--ink);border-radius:18px;background:var(--paper);box-shadow:8px 8px 0 var(--ink)}
+.fee-table caption{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.fee-table{width:100%;border-collapse:collapse;text-align:left}
+.fee-table thead{background:var(--ink);color:var(--cream)}
+.fee-table th{padding:14px 18px;font-family:var(--mono);font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-align:left;white-space:nowrap;color:var(--cream)}
+.fee-table th:last-child,.fee-table td:last-child{text-align:right}
+.fee-table td{padding:19px 18px;border-bottom:1px solid var(--line);vertical-align:middle;font-size:.89rem;line-height:1.5}
+.fee-table tbody tr:last-child td{border-bottom:0}
+.fee-table tbody tr:nth-child(even){background:rgba(251,246,236,.6)}
+.fee-batch{display:flex;flex-direction:column;gap:3px}
+.fee-batch strong{font-family:var(--serif);font-size:1.15rem;font-weight:700;line-height:1.2}
+.fee-batch span{font-family:var(--mono);font-size:.57rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--rust)}
+.fee-date{font-weight:650;white-space:nowrap}
+.fee-timing{white-space:nowrap}
+.fee-seats{font-weight:700}
+.fee-amount{font-family:var(--serif);font-size:1.3rem;font-weight:700;line-height:1.2;white-space:nowrap}
+.fee-amount small{display:block;margin-top:2px;font-family:var(--sans);font-size:.68rem;font-weight:500;line-height:1.35;color:var(--muted);white-space:nowrap}
+.fee-fine{margin-top:14px;font-size:.79rem;line-height:1.6;color:var(--muted)}
+.fee-notes{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:26px}
+.fee-note{padding:22px 24px;border:1px solid var(--line-strong);border-radius:16px;background:var(--paper)}
+.fee-note h3{display:flex;align-items:center;gap:9px;margin-bottom:12px;font-family:var(--serif);font-size:1.28rem;font-weight:700;line-height:1.2}
+.fee-note h3 .icon{width:19px;height:19px;color:var(--rust);stroke-width:2.2}
+.fee-note ul{display:grid;gap:8px}
+.fee-note li{display:flex;align-items:flex-start;gap:9px;font-size:.87rem;line-height:1.52;color:var(--muted)}
+.fee-note.include li::before{content:"";flex:none;width:10px;height:6px;margin:6px 3px 0 2px;border-left:2px solid var(--rust);border-bottom:2px solid var(--rust);transform:rotate(-45deg)}
+.fee-note.exclude li::before{content:"";flex:none;width:10px;height:2px;margin:9px 3px 0 2px;border-radius:2px;background:var(--muted)}
+.fee-scholarship{display:flex;align-items:flex-start;gap:12px;margin-top:20px;padding:15px 18px;border:1px solid rgba(245,165,36,.55);border-radius:14px;background:rgba(245,165,36,.16);font-size:.87rem;line-height:1.58}
+.fee-scholarship .icon{width:19px;height:19px;margin-top:3px;color:var(--rust);stroke-width:0;fill:var(--rust)}
+.fee-scholarship strong{font-weight:750}
+
+/* ============ TESTIMONIALS ============ */
+.testimonials{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.t-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.t-card{position:relative;display:flex;flex-direction:column;padding:26px;border:1px solid var(--line-strong);border-radius:18px;background:var(--cream)}
+.t-card.t-dark{border-color:var(--ink);background:var(--ink);color:var(--cream);box-shadow:8px 8px 0 var(--marigold)}
+.t-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}
+.t-stars{display:flex;gap:3px;color:var(--marigold)}
+.t-stars .icon{width:15px;height:15px;stroke:none;fill:currentColor}
+.t-mark{font-family:var(--serif);font-size:4rem;line-height:.55;color:rgba(245,165,36,.65);height:26px}
+.t-quote{margin-bottom:22px;font-family:var(--serif);font-size:1.13rem;line-height:1.52;letter-spacing:-.005em;color:var(--ink)}
+.t-card.t-dark .t-quote{color:var(--cream)}
+.t-person{display:flex;align-items:center;gap:12px;margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
+.t-card.t-dark .t-person{border-top-color:rgba(251,246,236,.16)}
+.t-avatar{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--marigold);color:var(--ink);font-family:var(--serif);font-size:1rem;font-weight:700;line-height:1}
+.t-name{font-size:.89rem;font-weight:750;line-height:1.3}
+.t-role{margin-top:2px;font-size:.75rem;line-height:1.42;color:var(--muted)}
+.t-card.t-dark .t-role{color:rgba(251,246,236,.64)}
+
+/* ============ FAQ ============ */
+.faq{background:var(--cream)}
+.faq-layout{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px);align-items:start}
+.faq-intro{position:sticky;top:100px}
+.faq-intro .section-head{margin-bottom:0}
+.faq-help{margin-top:24px;padding:17px 19px;border:1.5px dashed var(--line-strong);border-radius:14px;background:var(--paper);font-size:.87rem;line-height:1.62;color:var(--muted)}
+.faq-help strong{color:var(--ink)}
+.faq-help a{font-weight:750;color:var(--ink);text-decoration-color:var(--marigold);text-decoration-thickness:2px;text-underline-offset:3px}
+.faq-help a:hover{color:var(--rust)}
+.faq-list{border-top:1.5px solid var(--ink)}
+.faq-item{border-bottom:1.5px solid var(--line-strong)}
+.faq-item summary{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 0;font-family:var(--serif);font-size:clamp(1.08rem,1.5vw,1.27rem);font-weight:700;line-height:1.3;letter-spacing:-.01em;color:var(--ink);cursor:pointer;list-style:none;transition:color .2s}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:hover{color:var(--rust)}
+.faq-icon{position:relative;flex:none;width:30px;height:30px;border:1.5px solid var(--line-strong);border-radius:50%;transition:background .25s,border-color .25s}
+.faq-icon::before,.faq-icon::after{content:"";position:absolute;left:50%;top:50%;border-radius:2px;background:var(--ink);transition:transform .25s var(--ease),background .25s}
+.faq-icon::before{width:12px;height:1.8px;transform:translate(-50%,-50%)}
+.faq-icon::after{width:1.8px;height:12px;transform:translate(-50%,-50%)}
+.faq-item[open] .faq-icon{background:var(--ink);border-color:var(--ink)}
+.faq-item[open] .faq-icon::before{background:var(--cream)}
+.faq-item[open] .faq-icon::after{background:var(--cream);transform:translate(-50%,-50%) rotate(90deg)}
+.faq-answer{padding:0 48px 22px 0}
+.faq-answer p{max-width:64ch;font-size:.93rem;line-height:1.68;color:var(--muted)}
+
+/* ============ VISIT ============ */
+.visit{background:var(--paper);border-top:1px solid var(--line)}
+.visit-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4vw,52px);align-items:start}
+.visit-info{display:grid;gap:18px}
+.visit-block{padding:20px 22px;border:1px solid var(--line-strong);border-radius:16px;background:var(--cream)}
+.visit-block h3{display:flex;align-items:center;gap:9px;margin-bottom:8px;font-family:var(--serif);font-size:1.22rem;font-weight:700;line-height:1.2}
+.visit-block h3 .icon{width:19px;height:19px;color:var(--rust)}
+.visit-block address{font-size:.93rem;line-height:1.65;color:var(--ink)}
+.visit-block p{margin-top:8px;font-size:.86rem;line-height:1.6;color:var(--muted)}
+.visit-hours{display:grid;gap:8px;margin-top:4px}
+.visit-hours div{display:flex;justify-content:space-between;gap:16px;padding-bottom:8px;border-bottom:1px dashed var(--line);font-size:.87rem;line-height:1.45}
+.visit-hours div:last-child{padding-bottom:0;border-bottom:0}
+.visit-hours dt{font-weight:650;color:var(--ink)}
+.visit-hours dd{text-align:right;color:var(--muted)}
+.visit-actions{display:flex;flex-wrap:wrap;gap:10px}
+.visit-actions .btn{padding:11px 15px;font-size:.81rem;border-radius:10px}
+.visit-note{font-size:.78rem;line-height:1.55;color:var(--muted)}
+.map-card{margin:0;padding:12px;border-radius:20px;background:var(--ink);box-shadow:10px 10px 0 var(--marigold)}
+.map-frame{overflow:hidden;aspect-ratio:640/480;border-radius:12px;background:#f4ead3}
+.map-frame svg{width:100%;height:100%}
+.map-card figcaption{display:flex;justify-content:space-between;gap:6px 14px;flex-wrap:wrap;padding:11px 7px 3px;font-family:var(--mono);font-size:.58rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;line-height:1.5;color:rgba(251,246,236,.7)}
+.map-svg text{font-family:var(--sans)}
+.map-road{font-size:19px;font-weight:700;letter-spacing:.02em;fill:#6b655b;paint-order:stroke;stroke:#fffaf0;stroke-width:6px;stroke-linejoin:round}
+.map-label{font-size:18px;font-weight:750;fill:var(--ink);paint-order:stroke;stroke:#f4ead3;stroke-width:6px;stroke-linejoin:round}
+.map-pin-title{font-size:21px;font-weight:800;fill:var(--cream);letter-spacing:.005em}
+.map-pin-sub{font-size:16px;font-weight:600;fill:var(--marigold-2)}
+.map-small{font-size:16px;font-weight:700;letter-spacing:.07em;fill:#6f7658}
+.map-compass{font-size:14px;font-weight:800;letter-spacing:.04em;fill:var(--ink)}
+.map-pulse{transform-box:fill-box;transform-origin:center;animation:mapPulse 2.8s ease-out infinite}
+@keyframes mapPulse{0%{transform:scale(.5);opacity:.75}72%,100%{transform:scale(1.7);opacity:0}}
+
+/* ============ CONTACT / FORM ============ */
+.contact{background:var(--ink);color:var(--cream);overflow:hidden}
+.contact::before{content:"";position:absolute;inset:0;background:radial-gradient(46% 60% at 6% 10%,rgba(245,165,36,.14),transparent 65%),linear-gradient(rgba(251,246,236,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(251,246,236,.035) 1px,transparent 1px);background-size:auto,100% 44px,92px 44px;pointer-events:none}
+.contact .container{position:relative;z-index:1}
+.contact-grid{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:clamp(30px,5vw,64px);align-items:start}
+.contact-copy .section-head{margin-bottom:0}
+.contact-copy .section-head h2{margin-bottom:18px}
+.contact-copy .section-head > p{margin-bottom:24px}
+.next-steps{display:grid;gap:14px;margin-bottom:24px}
+.next-steps li{display:flex;align-items:flex-start;gap:14px}
+.next-steps .n{flex:none;display:grid;place-items:center;width:28px;height:28px;margin-top:1px;border:1.5px solid var(--marigold);border-radius:50%;font-family:var(--mono);font-size:.68rem;font-weight:700;line-height:1;color:var(--marigold)}
+.next-steps strong{display:block;font-size:.91rem;font-weight:750;line-height:1.38;color:var(--cream)}
+.next-steps span{display:block;margin-top:2px;font-size:.82rem;line-height:1.55;color:rgba(251,246,236,.64)}
+.demo-notice{display:flex;align-items:flex-start;gap:11px;margin-bottom:20px;padding:13px 15px;border:1px solid rgba(245,165,36,.36);border-radius:12px;background:rgba(245,165,36,.1);font-size:.81rem;line-height:1.58;color:rgba(251,246,236,.82)}
+.demo-notice .icon{width:18px;height:18px;margin-top:2px;color:var(--marigold)}
+.demo-notice strong{color:var(--marigold-2)}
+.contact-direct{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.85rem}
+.contact-direct a{display:inline-flex;align-items:center;gap:7px;padding-bottom:2px;border-bottom:1px solid rgba(251,246,236,.25);font-weight:650;color:var(--cream);text-decoration:none;transition:border-color .2s,color .2s}
+.contact-direct a:hover{border-color:var(--marigold);color:var(--marigold-2)}
+.contact-direct .icon{width:15px;height:15px;color:var(--marigold)}
+.form-card{--focus:#a85700;position:relative;padding:clamp(24px,3.5vw,36px);border-radius:20px;background:var(--cream);color:var(--ink);box-shadow:10px 10px 0 var(--marigold)}
+.form-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin-bottom:18px}
+.form-tag{padding:5px 9px;border:1px solid rgba(245,165,36,.55);border-radius:6px;background:rgba(245,165,36,.16);font-family:var(--mono);font-size:.59rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;line-height:1.5;color:var(--rust)}
+.form-time{font-family:var(--mono);font-size:.59rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;line-height:1.5;color:var(--muted)}
+.form-card h3{font-family:var(--serif);font-size:clamp(1.6rem,2.3vw,2rem);font-weight:700;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+.form-card h3 em{font-style:italic;color:var(--rust);text-decoration:underline;text-decoration-color:rgba(245,165,36,.62);text-decoration-thickness:.12em;text-underline-offset:.06em;text-decoration-skip-ink:none}
+.form-sub{margin:6px 0 20px;font-size:.86rem;line-height:1.58;color:var(--muted)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px 16px}
+.field{display:flex;flex-direction:column;min-width:0}
+.field.full{grid-column:1/-1}
+.field label{display:flex;justify-content:space-between;gap:8px;margin-bottom:7px;font-size:.7rem;font-weight:750;letter-spacing:.085em;text-transform:uppercase;line-height:1.4;color:var(--ink)}
+.field label .opt{font-family:var(--sans);font-size:.69rem;font-weight:500;letter-spacing:0;text-transform:none;color:var(--muted)}
+.field input,.field select,.field textarea{width:100%;min-height:46px;padding:12px 13px;border:1.5px solid rgba(20,27,61,.26);border-radius:10px;background:#fffdf8;font-size:.93rem;line-height:1.4;color:var(--ink);transition:border-color .2s,box-shadow .2s,background .2s;-webkit-appearance:none;appearance:none}
+.field textarea{min-height:92px;resize:vertical}
+.field input::placeholder,.field textarea::placeholder{color:#858a9e;opacity:1}
+.field input:hover,.field select:hover,.field textarea:hover{border-color:rgba(20,27,61,.5)}
+.field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{outline:2px solid var(--ink);outline-offset:1px;border-color:var(--ink);background:#fff;box-shadow:0 0 0 4px rgba(245,165,36,.45)}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:var(--red);background:#fff8f5}
+.field.invalid input:focus-visible,.field.invalid select:focus-visible,.field.invalid textarea:focus-visible{box-shadow:0 0 0 4px rgba(163,44,30,.16)}
+.field-error{margin-top:6px;font-size:.77rem;font-weight:600;line-height:1.45;color:var(--red)}
+.field-error:empty{display:none}
+.select-wrap{position:relative}
+.select-wrap select{padding-right:38px;cursor:pointer}
+.select-wrap::after{content:"";position:absolute;right:15px;top:50%;width:8px;height:8px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.form-actions{grid-column:1/-1;margin-top:3px}
+.form-actions .btn{width:100%}
+.form-fine{grid-column:1/-1;font-size:.75rem;line-height:1.58;color:var(--muted)}
+.form-success{outline:none}
+.success-icon{display:grid;place-items:center;width:56px;height:56px;margin-bottom:16px;border-radius:50%;background:var(--ink);color:var(--marigold);box-shadow:4px 4px 0 var(--marigold)}
+.success-icon .icon{width:26px;height:26px;stroke-width:2.2}
+.form-success h3{margin-top:12px;margin-bottom:12px;outline:none}
+.form-success p{font-size:.91rem;line-height:1.66;color:var(--muted)}
+.form-success p strong{color:var(--ink);font-weight:750}
+.success-summary{display:grid;gap:8px;margin:16px 0;padding:14px 16px;border:1px solid var(--line-strong);border-radius:12px;background:var(--paper)}
+.success-summary div{display:flex;justify-content:space-between;gap:16px;font-size:.83rem;line-height:1.45}
+.success-summary dt{flex:none;padding-top:2px;font-family:var(--mono);font-size:.59rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.success-summary dd{min-width:0;text-align:right;font-weight:650;color:var(--ink);overflow-wrap:anywhere}
+.form-success .form-fine{margin:0 0 18px}
+
+/* ============ FOOTER ============ */
+.site-footer{--focus:#ffc45c;background:var(--ink-deep);color:rgba(251,246,236,.76);padding:62px 0 26px}
+.site-footer .brand-name{color:var(--cream)}
+.site-footer .brand-sub{color:rgba(251,246,236,.55)}
+.site-footer .brand svg{border-radius:12px;background:var(--ink);box-shadow:0 0 0 1px rgba(251,246,236,.15)}
+.footer-grid{display:grid;grid-template-columns:1.5fr .75fr .95fr 1.2fr;gap:34px;padding-bottom:38px;border-bottom:1px solid rgba(251,246,236,.14)}
+.footer-brand p{max-width:34ch;margin:16px 0;font-size:.87rem;line-height:1.66}
+.footer-chip{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border:1px solid rgba(245,165,36,.35);border-radius:999px;font-family:var(--mono);font-size:.58rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;line-height:1.5;color:var(--marigold-2)}
+.footer-chip::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--marigold)}
+.footer-col h3{margin-bottom:15px;font-family:var(--mono);font-size:.63rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;line-height:1.5;color:var(--marigold-2)}
+.footer-col ul{display:grid;gap:8px}
+.footer-col a{font-size:.86rem;line-height:1.5;color:rgba(251,246,236,.8);text-decoration:none;transition:color .2s}
+.footer-col a:hover{color:var(--marigold-2)}
+.footer-col address{margin-bottom:10px;font-size:.86rem;line-height:1.65}
+.footer-col p{font-size:.84rem;line-height:1.6}
+.footer-col p + p{margin-top:8px}
+.footer-disclaimer{padding:18px 0;border-bottom:1px solid rgba(251,246,236,.12);font-size:.77rem;line-height:1.65;color:rgba(251,246,236,.58)}
+.footer-disclaimer strong{color:var(--marigold-2);font-weight:700}
+.footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;padding-top:18px;font-family:var(--mono);font-size:.58rem;font-weight:600;letter-spacing:.07em;line-height:1.6;text-transform:uppercase;color:rgba(251,246,236,.5)}
+.footer-bottom a{color:var(--marigold-2);text-decoration:none}
+.footer-bottom a:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* ============ FLOATING WHATSAPP ============ */
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:90;display:inline-flex;align-items:center;gap:9px;padding:12px 16px 12px 13px;border-radius:999px;background:var(--green);color:#fff;font-size:.83rem;font-weight:750;line-height:1;text-decoration:none;box-shadow:0 16px 34px -12px rgba(6,28,19,.65),inset 0 0 0 1px rgba(255,255,255,.14);transition:transform .2s var(--ease),background .2s,box-shadow .2s}
+.wa-float .icon{width:22px;height:22px;stroke:none;fill:currentColor}
+.wa-float:hover{transform:translateY(-2px);background:#17774d;box-shadow:0 20px 38px -12px rgba(6,28,19,.7)}
+.wa-float:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 6px var(--marigold)}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:1120px){
+  .nav-desktop ul{gap:14px}
+  .nav-desktop a:not(.btn){font-size:.81rem}
+  .nav-bar{gap:16px}
+}
+@media (max-width:980px){
+  .nav-desktop{display:none}
+  .menu-btn{display:inline-flex}
+  .header-actions{margin-left:auto}
+  .mobile-panel{display:block;position:absolute;top:100%;left:0;right:0;max-height:calc(100vh - 64px);max-height:calc(100dvh - 64px);overflow-y:auto;padding:8px 24px 24px;border-bottom:1px solid var(--line-strong);background:var(--cream);box-shadow:0 28px 44px -24px rgba(20,27,61,.45);visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .22s var(--ease),transform .22s var(--ease),visibility 0s linear .22s}
+  .mobile-panel.open{visibility:visible;opacity:1;transform:none;transition:opacity .22s var(--ease),transform .22s var(--ease),visibility 0s}
+  .mobile-nav a{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:13px 4px;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:1.32rem;font-weight:700;line-height:1.25;color:var(--ink);text-decoration:none}
+  .mobile-nav a span{font-family:var(--mono);font-size:.63rem;font-weight:700;letter-spacing:.08em;color:var(--muted)}
+  .mobile-nav a:hover{color:var(--rust)}
+  .mobile-meta{display:flex;flex-wrap:wrap;gap:4px 18px;margin:15px 0 16px;font-size:.8rem;line-height:1.5;color:var(--muted)}
+  .mobile-panel .btn{width:100%}
+  .hero-inner{grid-template-columns:minmax(0,1fr);gap:46px}
+  .hero-art{justify-self:start;max-width:440px}
+  .heading-row{grid-template-columns:minmax(0,1fr);gap:16px}
+  .section-intro{max-width:58ch}
+  .why-card.span-7{grid-column:span 12}
+  .why-card.span-5{grid-column:span 6}
+  .why-feature{grid-template-columns:minmax(0,1.25fr) auto}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .step,.step:first-child{padding:26px 24px 20px}
+  .step:nth-child(odd){padding-left:0}
+  .step:nth-child(even){padding-right:0;border-right:0}
+  .step:nth-child(n+3){border-top:1px solid rgba(251,246,236,.14)}
+  .rhythm{grid-template-columns:1fr 1fr}
+  .rhythm-title{grid-column:1/-1;border-right:0;border-bottom:1px solid rgba(251,246,236,.12)}
+  .rhythm-item{border-bottom:1px solid rgba(251,246,236,.1)}
+  .rhythm-item:nth-child(even){border-right:0}
+  .rhythm-item:nth-last-child(-n+2){border-bottom:0}
+  .toppers{grid-template-columns:minmax(0,1fr)}
+  .faculty-grid{grid-template-columns:minmax(0,1fr)}
+  .t-grid{grid-template-columns:minmax(0,1fr)}
+  .t-card{box-shadow:6px 6px 0 var(--marigold)}
+  .faq-layout{grid-template-columns:minmax(0,1fr);gap:30px}
+  .faq-intro{position:static}
+  .visit-grid{grid-template-columns:minmax(0,1fr)}
+  .contact-grid{grid-template-columns:minmax(0,1fr)}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+  .footer-col:last-child{grid-column:2/-1}
+  .map-card{max-width:680px}
+}
+@media (min-width:681px) and (max-width:980px){
+  .hero-art{max-width:none}
+  .pass-wrap{display:grid;grid-template-columns:minmax(0,410px) minmax(0,360px);gap:24px;align-items:end;justify-content:space-between}
+  .hero-note{max-width:none;margin-top:0}
+}
+@media (max-width:800px){
+  /* stacked fee table */
+  .table-wrap{border:0;border-radius:0;background:transparent;box-shadow:none;overflow:visible}
+  .fee-table,.fee-table tbody,.fee-table tr,.fee-table td{display:block;width:100%}
+  .fee-table thead{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  .fee-table tr{padding:8px 18px 10px;margin-bottom:14px;border:1.5px solid var(--line-strong);border-radius:16px;background:var(--paper);box-shadow:4px 4px 0 rgba(20,27,61,.09)}
+  .fee-table tbody tr:nth-child(even){background:var(--paper)}
+  .fee-table td{display:flex;align-items:baseline;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px dashed var(--line);text-align:right}
+  .fee-table td::before{content:attr(data-label);flex:none;font-family:var(--mono);font-size:.58rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;line-height:1.6;text-align:left;color:var(--muted)}
+  .fee-table td:first-child{display:block;padding:12px 0;margin-bottom:2px;border-bottom:1px solid var(--line-strong);text-align:left}
+  .fee-table td:first-child::before{display:block;margin-bottom:6px}
+  .fee-table td:last-child{padding-bottom:12px;border-bottom:0;text-align:right}
+  .fee-batch strong{font-size:1.25rem}
+  .fee-date,.fee-timing,.fee-amount{white-space:normal}
+  .fee-amount{font-size:1.22rem}
+  .fee-amount small{display:inline;margin-left:4px}
+  .fee-notes{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:760px){
+  .courses-grid{grid-template-columns:minmax(0,1fr)}
+  .stats-grid{grid-template-columns:1fr 1fr;padding:8px 0}
+  .stat{padding:18px 16px;border-left:1px solid rgba(20,27,61,.2);border-top:1px solid rgba(20,27,61,.18)}
+  .stat:nth-child(odd){padding-left:0;border-left:0}
+  .stat:nth-child(even){padding-right:0}
+  .stat:nth-child(1),.stat:nth-child(2){border-top:0;padding-top:20px}
+  .stat:nth-child(3),.stat:nth-child(4){padding-bottom:20px}
+  .ledger{grid-template-columns:minmax(0,1fr);padding:24px 22px;box-shadow:6px 6px 0 var(--marigold)}
+  .ledger-head{margin-bottom:6px}
+  .ledger-item{padding:16px 0;border-left:0;border-top:1px solid rgba(251,246,236,.14)}
+  .ledger-item:nth-child(2){padding-top:0;border-top:0}
+  .ledger-num{font-size:2.8rem;margin-bottom:4px}
+  .ledger-label{max-width:none}
+  .ledger-foot{margin-top:14px}
+}
+@media (max-width:640px){
+  .container{width:calc(100% - 32px)}
+  .nav-bar{min-height:66px;gap:10px}
+  .brand svg{width:36px;height:36px}
+  .brand{gap:8px}
+  .brand-name{font-size:1.22rem}
+  .brand-sub{font-size:.5rem;letter-spacing:.14em;margin-top:4px}
+  .cta-long{display:none}
+  .cta-short{display:inline}
+  .header-cta{padding:9px 11px;font-size:.77rem;border-radius:10px;gap:6px}
+  .menu-btn{width:40px;height:40px}
+  .mobile-panel{padding:6px 16px 20px;max-height:calc(100vh - 66px);max-height:calc(100dvh - 66px)}
+  .hero::before{background:radial-gradient(70% 42% at 82% 12%,rgba(245,165,36,.17),transparent 65%),radial-gradient(50% 45% at 0% 100%,rgba(38,53,116,.5),transparent 72%),var(--ink)}
+  .hero-inner{padding:38px 0 58px;gap:40px}
+  .kicker{font-size:.61rem;letter-spacing:.07em;padding:7px 11px;margin-bottom:18px}
+  .hero h1{margin-bottom:18px;line-height:1.04}
+  .hero-lead{margin-bottom:24px;font-size:.97rem;line-height:1.62}
+  .hero-actions{flex-direction:column;align-items:stretch;gap:10px;margin-bottom:22px}
+  .hero-actions .btn{width:100%}
+  .trust-chips{gap:7px 7px}
+  .trust-chips li{font-size:.75rem;padding:6px 10px}
+  .pass{padding:20px 20px 0;transform:rotate(-1.2deg);box-shadow:8px 8px 0 var(--marigold),0 30px 50px -26px rgba(0,0,0,.6)}
+  .pass-top{margin-bottom:18px}
+  .pass-brand span{font-size:.61rem}
+  .pass-brand span + span{font-size:.52rem}
+  .pass-title{margin-bottom:18px;font-size:1.82rem}
+  .pass-meta{gap:9px;margin-bottom:18px;padding-top:14px}
+  .pass-meta dd{font-size:.77rem}
+  .pass-stub{margin:0 -20px;padding:13px 20px}
+  .pass-stub::before,.pass-stub::after{top:-13px;width:24px;height:24px}
+  .pass-stub::before{left:-12px}
+  .pass-stub::after{right:-12px}
+  .barcode{width:126px;height:26px}
+  .hero-note{margin-top:30px;padding:13px 14px;gap:12px}
+  .hero-note p{font-size:.82rem}
+  .section{padding:58px 0}
+  .eyebrow{margin-bottom:14px;font-size:.64rem}
+  .section h2{line-height:1.09}
+  .why-grid{gap:14px}
+  .why-card,.why-card.span-7,.why-card.span-5{grid-column:span 12;padding:22px 20px}
+  .why-feature{grid-template-columns:minmax(0,1fr);gap:20px}
+  .seat-panel{align-items:flex-start}
+  .seat-grid{width:132px}
+  .seat-caption{text-align:left}
+  .card-icon{width:42px;height:42px}
+  .course-card{padding:22px 20px 20px}
+  .course-facts{grid-template-columns:1fr 1fr;gap:10px 14px}
+  .course-help{padding:16px 16px}
+  .step,.step:first-child,.step:nth-child(odd),.step:nth-child(even){padding:22px 0 18px;border-right:0}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .step:first-child{padding-top:24px}
+  .step + .step{border-top:1px solid rgba(251,246,236,.14)}
+  .step-top{margin-bottom:18px}
+  .step-num{font-size:2.6rem}
+  .rhythm{margin-top:32px}
+  .rhythm-title{padding:17px 16px}
+  .rhythm-item{padding:16px 14px}
+  .topper{padding:20px 18px}
+  .fac-card{padding:22px 20px}
+  .fee-note{padding:18px 18px}
+  .t-card{padding:22px 20px}
+  .faq-item summary{padding:17px 0;gap:14px}
+  .faq-answer{padding:0 0 19px}
+  .faq-help{margin-top:18px}
+  .visit-block{padding:17px 17px}
+  .visit-actions .btn{flex:1 1 auto}
+  .map-card{padding:9px;border-radius:16px;box-shadow:6px 6px 0 var(--marigold)}
+  .map-frame{border-radius:10px}
+  .contact-grid{gap:28px}
+  .form-card{padding:22px 18px;border-radius:16px;box-shadow:6px 6px 0 var(--marigold)}
+  .form-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+  .success-summary div{flex-direction:column;gap:2px}
+  .success-summary dd{text-align:left}
+  .site-footer{padding:48px 0 94px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:26px 22px;padding-bottom:28px}
+  .footer-brand{grid-column:1/-1}
+  .footer-col:last-child{grid-column:1/-1}
+  .wa-float{right:14px;bottom:14px;width:54px;height:54px;padding:0;justify-content:center}
+  .wa-float .wa-label{display:none}
+  .wa-float .icon{width:25px;height:25px}
+}
+@media (max-width:380px){
+  .brand-sub{display:none}
+  .hero h1{font-size:2.28rem}
+  .stat-label{font-size:.79rem}
+  .pass-meta{grid-template-columns:1fr 1fr}
+  .pass-meta div:last-child{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .hero-copy > *,.hero-art{animation:none!important;opacity:1!important;transform:none!important}
+  .reveal.pre{opacity:1!important;transform:none!important;transition:none!important}
+  .map-pulse{animation:none!important;opacity:.35}
+}
+</style>
+</head>
+<body id="top">
+
+<!-- ============ INLINE SVG SPRITE ============ -->
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <symbol id="i-logo" viewBox="0 0 48 48">
+    <rect x="2" y="2" width="44" height="44" rx="12" fill="#141b3d"/>
+    <path d="M11 36V28h7v-6h7v-6h8" fill="none" stroke="#fbf6ec" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M11 36h26" fill="none" stroke="#f5a524" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="36" cy="14" r="4" fill="#f5a524"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 12h14M13 6l6 6-6 6"/>
+  </symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4.5 12.5l4.6 4.6L19.5 6.5"/>
+  </symbol>
+  <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 20v-1.6a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V20"/>
+    <circle cx="9" cy="7.5" r="3.2"/>
+    <path d="M21.5 20v-1.6a4 4 0 0 0-3-3.85M15.5 4.4a3.2 3.2 0 0 1 0 6.2"/>
+  </symbol>
+  <symbol id="i-board" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="4" width="18" height="12" rx="2"/>
+    <path d="M8 20h8M12 16v4M7 8.5h5M7 11.5h8"/>
+  </symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9"/>
+    <path d="M12 7v5l3.2 2"/>
+  </symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.3 9 9 0 0 1-3.6-.75L3 21l1.7-4.8A8 8 0 0 1 4 11.5 8.4 8.4 0 0 1 12.5 3.2 8.4 8.4 0 0 1 21 11.5Z"/>
+    <path d="M8.5 11.5h.01M12.5 11.5h.01M16.5 11.5h.01"/>
+  </symbol>
+  <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9"/>
+    <circle cx="12" cy="12" r="5"/>
+    <circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/>
+  </symbol>
+  <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5Z"/>
+    <path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 20.5ZM8 7.5h8M8 11h5"/>
+  </symbol>
+  <symbol id="i-timer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="13.5" r="7.5"/>
+    <path d="M12 9.5v4l2.6 1.6M9.5 2.5h5M12 2.5v3.2M18.6 6.2l1.6-1.6M5.4 6.2 3.8 4.6"/>
+  </symbol>
+  <symbol id="i-loop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 11a8 8 0 0 0-14.6-3.5L4 9.5M4 4v5.5h5.5M4 13a8 8 0 0 0 14.6 3.5L20 14.5M20 20v-5.5h-5.5"/>
+  </symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 21s7-6.1 7-11.2A7 7 0 0 0 5 9.8C5 14.9 12 21 12 21Z"/>
+    <circle cx="12" cy="9.8" r="2.5"/>
+  </symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="5" width="18" height="14" rx="2.5"/>
+    <path d="m4 7 8 6 8-6"/>
+  </symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6.6 3.5h2.9l1.5 3.7-2 1.3a12.4 12.4 0 0 0 6.5 6.5l1.3-2 3.7 1.5v2.9a2.1 2.1 0 0 1-2.3 2.1A16.8 16.8 0 0 1 4.5 5.8a2.1 2.1 0 0 1 2.1-2.3Z"/>
+  </symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/>
+    <path d="M8 3v4M16 3v4M3.5 10h17"/>
+  </symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+    <path d="M12.04 2.02a9.9 9.9 0 0 0-8.5 14.98L2.1 22l5.13-1.35a9.9 9.9 0 1 0 4.81-18.63Zm0 1.8a8.1 8.1 0 0 1 0 16.2 8.06 8.06 0 0 1-4.1-1.12l-.3-.17-3.04.8.81-2.97-.2-.31a8.1 8.1 0 0 1 6.83-12.43Zm-3.5 4.1c-.2 0-.5.08-.77.37-.27.29-1.02 1-1.02 2.43s1.04 2.82 1.18 3.02c.15.2 2.04 3.2 5.02 4.37 2.47.97 2.98.78 3.52.73.54-.05 1.73-.7 1.97-1.39.24-.68.24-1.27.17-1.39-.07-.12-.27-.2-.56-.34-.3-.15-1.73-.85-2-.95-.27-.1-.46-.15-.66.15-.2.29-.76.95-.93 1.15-.17.2-.34.22-.63.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.75-1.64-2.05-.17-.29-.02-.45.13-.6.13-.13.3-.34.44-.51.15-.17.2-.29.3-.49.1-.2.05-.37-.02-.51-.08-.15-.66-1.6-.9-2.19-.24-.57-.49-.49-.66-.5h-.56Z"/>
+  </symbol>
+  <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+    <path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.4L12 17.4l-5.8 3 1.1-6.4L2.6 9.4l6.5-.9z"/>
+  </symbol>
+  <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9"/>
+    <path d="M12 11v5M12 8h.01"/>
+  </symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="ribbon" role="note">SAMPLE DEMO SITE <span class="dot">·</span> Built by SiteIn48</div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="site-header">
+  <div class="container nav-bar">
+    <a class="brand" href="#top" aria-label="Aarohan Career Academy — back to top">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-logo"/></svg>
+      <span class="brand-text">
+        <span class="brand-name">Aarohan</span>
+        <span class="brand-sub">Career Academy</span>
+      </span>
+    </a>
+    <nav class="nav-desktop" aria-label="Primary">
+      <ul role="list">
+        <li><a href="#why">Why us</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#method">Method</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#faculty">Faculty</a></li>
+        <li><a href="#fees">Fees</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm header-cta" href="#demo" aria-label="Book a free demo class">
+        <span class="cta-long">Book a free demo class</span><span class="cta-short">Free demo</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-panel" id="mobile-menu" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <ul class="mobile-nav" role="list">
+        <li><a href="#why">Why Aarohan <span>01</span></a></li>
+        <li><a href="#courses">Courses <span>02</span></a></li>
+        <li><a href="#method">How we teach <span>03</span></a></li>
+        <li><a href="#results">Sample results <span>04</span></a></li>
+        <li><a href="#faculty">Faculty <span>05</span></a></li>
+        <li><a href="#fees">Fees &amp; batches <span>06</span></a></li>
+        <li><a href="#testimonials">Testimonials <span>07</span></a></li>
+        <li><a href="#faq">FAQ <span>08</span></a></li>
+        <li><a href="#visit">Visit us <span>09</span></a></li>
+      </ul>
+    </nav>
+    <p class="mobile-meta"><span>Vijay Nagar, Indore</span><span>Mon–Sat · 8 am–8 pm</span></p>
+    <a class="btn btn-primary" href="#demo">Book a free demo class <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="kicker"><span class="dot" aria-hidden="true"></span> Vijay Nagar, Indore · January 2027 batches open</p>
+      <h1 id="hero-title"><span class="line">A clear plan.</span> <span class="line">A smaller batch.</span> <span class="line">A real shot at your <em>government job.</em></span></h1>
+      <p class="hero-lead">Aarohan Career Academy is a full-time SSC, Banking and MPPSC coaching institute in Indore. Batches of 24, teachers who stay all year, and a mentor who knows exactly where you stand.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#demo">Book a free demo class <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="#courses">Explore courses &amp; fees</a>
+      </div>
+      <ul class="trust-chips" role="list" aria-label="What you can expect at Aarohan">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> 3 free demo classes</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Max 24 per batch</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Hindi + English teaching</li>
+      </ul>
+    </div>
+    <div class="hero-art">
+      <div class="pass-wrap">
+        <article class="pass" aria-label="Sample demo class pass">
+          <div class="pass-top">
+            <div class="pass-brand"><span>Aarohan</span><span>Career Academy · Indore</span></div>
+            <span class="pass-tag">Sample pass</span>
+          </div>
+          <p class="pass-kicker">Demo class pass · 2027</p>
+          <p class="pass-title">Three classes, on us. <em>Then you decide.</em></p>
+          <dl class="pass-meta">
+            <div><dt>For</dt><dd>SSC · Banking · MPPSC</dd></div>
+            <div><dt>Where</dt><dd>Scheme 54, Vijay Nagar</dd></div>
+            <div><dt>Cost</dt><dd>₹0</dd></div>
+          </dl>
+          <div class="pass-stub">
+            <div class="barcode" aria-hidden="true"></div>
+            <span class="pass-no">NO. A-2027-IND</span>
+          </div>
+        </article>
+        <div class="hero-note">
+          <span class="badge-24" aria-hidden="true">24</span>
+          <p><strong>Seats per batch, capped.</strong> You get called on, corrected and followed up — not lost in a back row.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats" aria-label="Aarohan at a glance">
+  <div class="container stats-grid">
+    <div class="stat"><span class="stat-num">24</span><span class="stat-label">students per batch — never more</span></div>
+    <div class="stat"><span class="stat-num">11</span><span class="stat-label">years at our Vijay Nagar desk</span></div>
+    <div class="stat"><span class="stat-num">5</span><span class="stat-label">full-time teachers, one staff room</span></div>
+    <div class="stat"><span class="stat-num">3</span><span class="stat-label">free demo classes before you pay</span></div>
+  </div>
+</section>
+
+<!-- ============ WHY ============ -->
+<section class="section why" id="why" aria-labelledby="why-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="num">01</span><span class="line" aria-hidden="true"></span>Why Aarohan</p>
+      <div class="heading-row">
+        <h2 id="why-title">Big enough to teach it properly. <em>Small enough to know your name.</em></h2>
+        <p class="section-intro">A syllabus is easy to sell. Attention is harder to give. Aarohan is built around the three things that actually move a score: attention, feedback and a plan you can keep.</p>
+      </div>
+    </div>
+    <div class="why-grid">
+      <article class="why-card card-ink span-7 why-feature reveal">
+        <div>
+          <div class="why-top"><span class="card-tag">The 24 rule</span></div>
+          <h3>Your batch has 24 seats. Not 240.</h3>
+          <p>Every batch is capped at 24 and takes one lead teacher and one mentor from the first class to the last mock. Fewer students means we can correct your errors in class, spot a slipping accuracy score in week three, and still know your target exam by name.</p>
+        </div>
+        <div class="seat-panel" aria-hidden="true">
+          <div class="seat-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <span class="seat-caption">24 seats · one batch</span>
+        </div>
+      </article>
+      <article class="why-card span-5 reveal" style="--d:80ms">
+        <div class="why-top">
+          <span class="card-icon" aria-hidden="true"><svg class="icon"><use href="#i-board"/></svg></span>
+          <span class="card-tag">Full-time faculty</span>
+        </div>
+        <h3>Teachers who are here on Tuesday.</h3>
+        <p>No guest lecturers who fly in for a weekend seminar. Our five full-time teachers take the classes, run the doubt desk, correct your tests and remember which question you left blank last week.</p>
+      </article>
+      <article class="why-card span-5 reveal">
+        <div class="why-top">
+          <span class="card-icon" aria-hidden="true"><svg class="icon"><use href="#i-clock"/></svg></span>
+          <span class="card-tag">5–7 pm · Mon–Sat</span>
+        </div>
+        <h3>A doubt desk that opens every day.</h3>
+        <p>From 5 to 7 pm, Monday to Saturday, walk in with the sum or paragraph that would not click. No appointment and no “ask sir after class”. Two subject teachers are always on the desk.</p>
+      </article>
+      <article class="why-card span-7 reveal" style="--d:80ms">
+        <div class="why-top">
+          <span class="card-icon" aria-hidden="true"><svg class="icon"><use href="#i-chat"/></svg></span>
+          <span class="card-tag">Parent update · every 6 weeks</span>
+        </div>
+        <h3>Parents hear from us before the result does.</h3>
+        <p>Every six weeks, your mentor calls home with three things: attendance, the trend in your mock scores and one specific thing to fix before the next test. No vague “doing fine” updates, and no surprises in the final month.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COURSES ============ -->
+<section class="section courses" id="courses" aria-labelledby="courses-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="num">02</span><span class="line" aria-hidden="true"></span>Courses</p>
+      <div class="heading-row">
+        <h2 id="courses-title">Four focused programmes. <em>One honest promise.</em></h2>
+        <p class="section-intro">Each programme is built around one exam family, with the batch limit, contact hours and test count written down before you pay. Here is exactly what the year looks like.</p>
+      </div>
+    </div>
+    <div class="courses-grid">
+      <article class="course-card reveal">
+        <div class="course-top"><span class="course-code">SSC-01</span><span class="course-seats">24 max</span></div>
+        <h3>SSC CGL + CHSL</h3>
+        <p class="course-for"><strong>Who it’s for:</strong> Graduates and 12th-pass students aiming for central government officer and clerical posts.</p>
+        <dl class="course-facts">
+          <div><dt>Duration</dt><dd>10 months · 6 days a week · 2.5 hrs/day</dd></div>
+          <div><dt>Batch size</dt><dd>24 students (hard cap)</dd></div>
+        </dl>
+        <p class="mini-label">What’s included</p>
+        <ul class="course-includes">
+          <li>Complete Tier 1 + Tier 2 syllabus, taught from basics</li>
+          <li>90+ sectional tests and 24 full-length mocks</li>
+          <li>Typing &amp; DEST practice, interview guidance</li>
+        </ul>
+        <p class="course-outcome"><strong>Outcome</strong>A full Tier 1 + Tier 2 run, 30+ timed mocks and a section-wise strategy you have already rehearsed.</p>
+        <a class="course-link" href="#demo" data-exam="SSC CGL + CHSL">Ask about this batch <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="course-card reveal" style="--d:80ms">
+        <div class="course-top"><span class="course-code">BANK-02</span><span class="course-seats">22 max</span></div>
+        <h3>Bank PO + Clerk</h3>
+        <p class="course-for"><strong>Who it’s for:</strong> Graduates targeting IBPS PO, SBI PO, IBPS Clerk, SBI Clerk and RRB exams.</p>
+        <dl class="course-facts">
+          <div><dt>Duration</dt><dd>8 months · 6 days a week · 2.5 hrs/day</dd></div>
+          <div><dt>Batch size</dt><dd>22 students (hard cap)</dd></div>
+        </dl>
+        <p class="mini-label">What’s included</p>
+        <ul class="course-includes">
+          <li>Prelims + Mains: Quant, Reasoning, English, Banking Awareness</li>
+          <li>40 speed tests and 20 full-length mocks</li>
+          <li>Descriptive paper practice, interview &amp; GD panels</li>
+        </ul>
+        <p class="course-outcome"><strong>Outcome</strong>A 45-second-per-question habit in Quant and Reasoning, plus a Mains writing routine that holds up under pressure.</p>
+        <a class="course-link" href="#demo" data-exam="Bank PO + Clerk">Ask about this batch <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="course-card reveal">
+        <div class="course-top"><span class="course-code">MPPSC-03</span><span class="course-seats">20 max</span></div>
+        <h3>MPPSC Foundation</h3>
+        <p class="course-for"><strong>Who it’s for:</strong> Graduates preparing for the MP Public Service Commission, in Hindi or English medium.</p>
+        <dl class="course-facts">
+          <div><dt>Duration</dt><dd>12 months · 6 days a week · 2.5 hrs/day</dd></div>
+          <div><dt>Batch size</dt><dd>20 students (hard cap)</dd></div>
+        </dl>
+        <p class="mini-label">What’s included</p>
+        <ul class="course-includes">
+          <li>GS I–IV + CSAT, taught in Hindi and English</li>
+          <li>Weekly answer-writing with personal corrections</li>
+          <li>36 full-length tests + MP current-affairs briefs</li>
+        </ul>
+        <p class="course-outcome"><strong>Outcome</strong>Syllabus covered twice, 60+ evaluated answer scripts and a Mains-ready notes file you built yourself.</p>
+        <a class="course-link" href="#demo" data-exam="MPPSC Foundation">Ask about this batch <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="course-card reveal" style="--d:80ms">
+        <div class="course-top"><span class="course-code">POLICE-04</span><span class="course-seats">24 max</span></div>
+        <h3>MP Police Constable</h3>
+        <p class="course-for"><strong>Who it’s for:</strong> 12th-pass students preparing for the MP Police Constable written paper and physical test.</p>
+        <dl class="course-facts">
+          <div><dt>Duration</dt><dd>5 months · 6 days a week · 2 hrs/day</dd></div>
+          <div><dt>Batch size</dt><dd>24 students (hard cap)</dd></div>
+        </dl>
+        <p class="mini-label">What’s included</p>
+        <ul class="course-includes">
+          <li>Maths, Reasoning, General Knowledge and Hindi</li>
+          <li>Weekly written mocks on the exam pattern</li>
+          <li>Physical-test guidance: 800 m run, shot put, long jump</li>
+        </ul>
+        <p class="course-outcome"><strong>Outcome</strong>Exam-pattern accuracy in Maths and Reasoning, plus a six-day physical practice schedule you can actually follow.</p>
+        <a class="course-link" href="#demo" data-exam="MP Police Constable">Ask about this batch <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </article>
+    </div>
+    <div class="course-help reveal">
+      <p><strong>Not sure which exam fits?</strong> Tell us where you are starting from — we will tell you honestly which batch makes sense, even if it is not ours.</p>
+      <a href="#demo">Talk to a mentor first <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ METHOD ============ -->
+<section class="section method dark" id="method" aria-labelledby="method-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="num">03</span><span class="line" aria-hidden="true"></span>How we teach</p>
+      <div class="heading-row">
+        <h2 id="method-title">Four habits, repeated until they <em>become yours.</em></h2>
+        <p class="section-intro">No surprise tests and no “cover the syllabus and run”. Every week at Aarohan follows the same rhythm, so you always know what is being taught, what is being tested and what to fix next.</p>
+      </div>
+    </div>
+    <ol class="steps">
+      <li class="step reveal">
+        <div class="step-top"><span class="step-num" aria-hidden="true">01</span><span class="step-icon" aria-hidden="true"><svg class="icon"><use href="#i-target"/></svg></span></div>
+        <h3>Find the gap first.</h3>
+        <p>A 45-minute diagnostic before your first class tells us where you actually stand in each section. We use it to set a realistic target score and a topic order for you — not a generic study plan.</p>
+        <div class="step-foot"><span class="step-detail">Day one · one-page plan</span></div>
+      </li>
+      <li class="step reveal" style="--d:70ms">
+        <div class="step-top"><span class="step-num" aria-hidden="true">02</span><span class="step-icon" aria-hidden="true"><svg class="icon"><use href="#i-book"/></svg></span></div>
+        <h3>Teach it twice.</h3>
+        <p>Every concept is taught in class and revisited in a 20-minute Saturday recap. We do not move ahead until at least 80% of the batch can solve the basic questions without help.</p>
+        <div class="step-foot"><span class="step-detail">Class → recap → basics check</span></div>
+      </li>
+      <li class="step reveal" style="--d:140ms">
+        <div class="step-top"><span class="step-num" aria-hidden="true">03</span><span class="step-icon" aria-hidden="true"><svg class="icon"><use href="#i-timer"/></svg></span></div>
+        <h3>Practise under the clock.</h3>
+        <p>Sectional test every Tuesday; full-length mock every Saturday at 10 am, on the exam’s own timer. The paper is discussed the same day, while the mistakes still sting.</p>
+        <div class="step-foot"><span class="step-detail">Tue sectional · Sat full mock</span></div>
+      </li>
+      <li class="step reveal" style="--d:210ms">
+        <div class="step-top"><span class="step-num" aria-hidden="true">04</span><span class="step-icon" aria-hidden="true"><svg class="icon"><use href="#i-loop"/></svg></span></div>
+        <h3>Review. Correct. Repeat.</h3>
+        <p>A 1:1 mentor review every fortnight, a corrected study plan and a parent update every six weeks. If a score drops for two tests in a row, we change the method before it becomes a habit.</p>
+        <div class="step-foot"><span class="step-detail">Fortnightly 1:1 · parent call</span></div>
+      </li>
+    </ol>
+    <dl class="rhythm reveal">
+      <div class="rhythm-title"><span>The weekly rhythm</span><strong>Same days. Same standards.</strong></div>
+      <div class="rhythm-item"><dt>Mon–Fri</dt><dd>Concept classes<small>8:00 am, 4:30 pm &amp; 5:30 pm batches</small></dd></div>
+      <div class="rhythm-item"><dt>Tuesday</dt><dd>Sectional test<small>20–30 minutes, same-day discussion</small></dd></div>
+      <div class="rhythm-item"><dt>Saturday</dt><dd>Full-length mock<small>10:00 am, on the exam clock</small></dd></div>
+      <div class="rhythm-item"><dt>Daily</dt><dd>Doubt desk<small>5:00–7:00 pm, walk in</small></dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ RESULTS ============ -->
+<section class="section results" id="results" aria-labelledby="results-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="num">04</span><span class="line" aria-hidden="true"></span>Sample results</p>
+      <div class="heading-row">
+        <div>
+          <h2 id="results-title">Our 2026 batch results, <em>shown honestly.</em></h2>
+          <p class="sample-flag">Illustrative sample data · not real student outcomes</p>
+        </div>
+        <p class="section-intro">These are placeholder numbers for our demo, not real results. They show how we would report a year: how many sat, how many crossed a written stage and how many joined a post.</p>
+      </div>
+    </div>
+    <div class="ledger reveal">
+      <div class="ledger-head"><span>Aarohan · 2026 final-year batches</span><span>Sample ledger · illustrative only</span></div>
+      <div class="ledger-item"><span class="ledger-num">64</span><span class="ledger-label">students in final-year batches</span></div>
+      <div class="ledger-item"><span class="ledger-num">41</span><span class="ledger-label">cleared at least one written stage</span></div>
+      <div class="ledger-item"><span class="ledger-num">19</span><span class="ledger-label">received a final selection letter</span></div>
+      <div class="ledger-foot"><span><strong>12 of 19</strong> selections came in a student’s first attempt.</span><span>Fictional figures for layout demonstration.</span></div>
+    </div>
+    <div class="toppers">
+      <article class="topper reveal">
+        <div class="topper-top">
+          <span class="avatar" aria-hidden="true">AS</span>
+          <div><h3 class="topper-name">Ananya Sharma</h3><p class="topper-place">B.Com graduate · Vijay Nagar, Indore</p></div>
+        </div>
+        <p class="topper-result">Sample selection: IBPS PO (Provisional)</p>
+        <p class="topper-quote">“I came in scoring 9 in Quant. Meera ma’am made me redo the same 12 patterns until 9 became 24. The batch was small enough that she noticed on day four.”</p>
+        <div class="topper-meta"><span class="topper-tag">Sample profile 01</span><span class="topper-attempt">First attempt · 2026 sample</span></div>
+      </article>
+      <article class="topper reveal" style="--d:80ms">
+        <div class="topper-top">
+          <span class="avatar" aria-hidden="true">RV</span>
+          <div><h3 class="topper-name">Rohit Verma</h3><p class="topper-place">B.A. graduate · Rau, Indore</p></div>
+        </div>
+        <p class="topper-result">Sample result: SSC CGL Tier 2 qualified</p>
+        <p class="topper-quote">“The Saturday 10 am mocks were brutal in the best way. By March, sitting for three hours with the clock on felt completely normal.”</p>
+        <div class="topper-meta"><span class="topper-tag">Sample profile 02</span><span class="topper-attempt">Second attempt · 2026 sample</span></div>
+      </article>
+      <article class="topper reveal" style="--d:160ms">
+        <div class="topper-top">
+          <span class="avatar" aria-hidden="true">SP</span>
+          <div><h3 class="topper-name">Sneha Patidar</h3><p class="topper-place">B.Sc. graduate · Palasia, Indore</p></div>
+        </div>
+        <p class="topper-result">Sample result: MPPSC Prelims cleared</p>
+        <p class="topper-quote">“Alok sir corrected 43 of my answer scripts himself. I stopped memorising and started writing like a Mains candidate.”</p>
+        <div class="topper-meta"><span class="topper-tag">Sample profile 03</span><span class="topper-attempt">First attempt · 2026 sample</span></div>
+      </article>
+    </div>
+    <p class="sample-foot"><strong>Please read this twice:</strong> every name, initials avatar, number and outcome in this section is illustrative sample content for a design demo. None of it is a claim about a real student, a real batch or a real selection.</p>
+  </div>
+</section>
+
+<!-- ============ FACULTY ============ -->
+<section class="section faculty" id="faculty" aria-labelledby="faculty-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="num">05</span><span class="line" aria-hidden="true"></span>Faculty</p>
+      <div class="heading-row">
+        <div>
+          <h2 id="faculty-title">The people who will <em>actually teach you.</em></h2>
+          <p class="sample-flag">Sample profiles · illustrative content</p>
+        </div>
+        <p class="section-intro">Five full-time teachers share one staff room and one rule: if you are stuck, the teacher stays back. Here are three of them, with sample profiles written for this demo.</p>
+      </div>
+    </div>
+    <div class="faculty-grid">
+      <article class="fac-card reveal">
+        <div class="fac-top"><span class="fac-avatar" aria-hidden="true">MD</span><span class="fac-no">FAC-01</span></div>
+        <h3>Meera Deshmukh</h3>
+        <p class="fac-role">Quantitative Aptitude &amp; Reasoning</p>
+        <p class="fac-cred">B.Tech (Electronics) · 9 years teaching competitive exams</p>
+        <p class="fac-bio">Known for reducing Quant to 12 reusable patterns and for not moving on until the whole batch can do the sum without a calculator.</p>
+        <p class="fac-aside">Runs the 7:00 am doubt slot for working students.</p>
+      </article>
+      <article class="fac-card reveal" style="--d:80ms">
+        <div class="fac-top"><span class="fac-avatar" aria-hidden="true">AT</span><span class="fac-no">FAC-02</span></div>
+        <h3>Alok Tiwari</h3>
+        <p class="fac-role">Polity, History &amp; MP GK</p>
+        <p class="fac-cred">M.A. Political Science · 11 years · MPPSC Mains answer-writing mentor</p>
+        <p class="fac-bio">Teaches Polity through case studies and Madhya Pradesh current affairs through weekly newspaper mapping. Reads and corrects every Mains answer himself.</p>
+        <p class="fac-aside">Has solved every MPPSC GS paper since 2012 — twice.</p>
+      </article>
+      <article class="fac-card reveal" style="--d:160ms">
+        <div class="fac-top"><span class="fac-avatar" aria-hidden="true">FS</span><span class="fac-no">FAC-03</span></div>
+        <h3>Farhan Sheikh</h3>
+        <p class="fac-role">English &amp; Banking Awareness</p>
+        <p class="fac-cred">M.A. English · 8 years · Interview and GD coach</p>
+        <p class="fac-bio">Works on error-free grammar, reading speed and the confidence to speak — not long vocabulary lists nobody uses.</p>
+        <p class="fac-aside">Opens every class with a 90-second vocabulary drill.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEES ============ -->
+<section class="section fees" id="fees" aria-labelledby="fees-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="num">06</span><span class="line" aria-hidden="true"></span>Fees &amp; batches</p>
+      <div class="heading-row">
+        <h2 id="fees-title">One fee, written down. <em>Nothing added later.</em></h2>
+        <p class="section-intro">No registration charge and no surprise “material fee” in month three. Pay 40% to hold a seat and the rest in two instalments. Every batch includes printed notes, all tests and the doubt desk.</p>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="table-wrap">
+        <table class="fee-table">
+          <caption>Sample fee and batch table for Aarohan Career Academy, January–February 2027</caption>
+          <colgroup><col style="width:31%"><col style="width:16%"><col style="width:21%"><col style="width:11%"><col style="width:21%"></colgroup>
+          <thead>
+            <tr><th scope="col">Batch</th><th scope="col">Starts</th><th scope="col">Timings (Mon–Sat)</th><th scope="col">Seats</th><th scope="col">Total fee</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Batch"><span class="fee-batch"><span class="fee-batch-code">SSC-01</span><strong>SSC Foundation · CGL + CHSL</strong><span>Class 12 pass / graduate</span></span></td>
+              <td data-label="Starts" class="fee-date">Tue, 12 Jan 2027</td>
+              <td data-label="Timings" class="fee-timing">4:30–7:00 pm</td>
+              <td data-label="Seats" class="fee-seats">24</td>
+              <td data-label="Total fee" class="fee-amount">₹32,000 <small>or 3 instalments</small></td>
+            </tr>
+            <tr>
+              <td data-label="Batch"><span class="fee-batch"><span class="fee-batch-code">BANK-02</span><strong>Bank PO + Clerk</strong><span>Graduate · any stream</span></span></td>
+              <td data-label="Starts" class="fee-date">Mon, 18 Jan 2027</td>
+              <td data-label="Timings" class="fee-timing">8:00–10:30 am</td>
+              <td data-label="Seats" class="fee-seats">22</td>
+              <td data-label="Total fee" class="fee-amount">₹28,000 <small>or 3 instalments</small></td>
+            </tr>
+            <tr>
+              <td data-label="Batch"><span class="fee-batch"><span class="fee-batch-code">MPPSC-03</span><strong>MPPSC Foundation · Prelims + Mains</strong><span>Graduate · Hindi or English medium</span></span></td>
+              <td data-label="Starts" class="fee-date">Mon, 1 Feb 2027</td>
+              <td data-label="Timings" class="fee-timing">5:30–8:00 pm</td>
+              <td data-label="Seats" class="fee-seats">20</td>
+              <td data-label="Total fee" class="fee-amount">₹42,000 <small>or 3 instalments</small></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fee-fine">Sample figures for this demo. Fees include GST and all study material; receipts are issued by email and SMS. A seat is held only after the 40% first instalment. The 5-month MP Police Constable batch starts in March 2027 — its sample fee is ₹18,000; ask at the desk.</p>
+    </div>
+    <div class="fee-notes">
+      <div class="fee-note include reveal">
+        <h3><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>What the fee includes</h3>
+        <ul role="list">
+          <li>Printed notes, practice sheets and monthly current-affairs briefs</li>
+          <li>All sectional tests, full-length mocks and same-day discussions</li>
+          <li>Daily doubt desk and fortnightly 1:1 mentor reviews</li>
+          <li>Parent update calls and access to every parent–teacher meeting</li>
+        </ul>
+      </div>
+      <div class="fee-note exclude reveal" style="--d:80ms">
+        <h3><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>What it does not include</h3>
+        <ul role="list">
+          <li>Government exam application fees</li>
+          <li>Hostel, PG accommodation or travel</li>
+          <li>Ground charges for MP Police physical practice</li>
+        </ul>
+      </div>
+    </div>
+    <p class="fee-scholarship reveal"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span><strong>Merit-cum-means scholarship (sample policy):</strong> 20% off the total fee for students with 80% or above in Class 12 or graduation. Two seats per batch — ask at the admission desk before paying.</span></p>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section testimonials" id="testimonials" aria-labelledby="testimonials-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="num">07</span><span class="line" aria-hidden="true"></span>Testimonials</p>
+      <div class="heading-row">
+        <div>
+          <h2 id="testimonials-title">What families in Indore <em>tell us.</em></h2>
+          <p class="sample-flag">Sample testimonials · illustrative quotes</p>
+        </div>
+        <p class="section-intro">Three notes from the people who sit across our admission desk. The names, quotes and locations here are written for this demo and are not real reviews.</p>
+      </div>
+    </div>
+    <div class="t-grid">
+      <article class="t-card reveal">
+        <div class="t-top">
+          <div class="t-stars" role="img" aria-label="5 out of 5 stars, sample rating"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg></div>
+          <span class="t-mark" aria-hidden="true">“</span>
+        </div>
+        <blockquote class="t-quote">“We chose Aarohan after two other demo classes. What convinced us was the batch size — and the call in week six telling us exactly where our daughter stood in Maths, not just ‘she is doing well’.”</blockquote>
+        <div class="t-person"><span class="t-avatar" aria-hidden="true">RC</span><div><p class="t-name">Ritu Choudhary</p><p class="t-role">Parent of a Class 12 student · Palasia, Indore</p></div></div>
+      </article>
+      <article class="t-card t-dark reveal" style="--d:80ms">
+        <div class="t-top">
+          <div class="t-stars" role="img" aria-label="5 out of 5 stars, sample rating"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg></div>
+          <span class="t-mark" aria-hidden="true">“</span>
+        </div>
+        <blockquote class="t-quote">“I had cleared prelims twice and failed Mains both times. Alok sir made me write 60 answers and corrected every one. The difference was not more material; it was feedback.”</blockquote>
+        <div class="t-person"><span class="t-avatar" aria-hidden="true">DJ</span><div><p class="t-name">Devansh Jain</p><p class="t-role">SSC CGL aspirant · Rau, Indore</p></div></div>
+      </article>
+      <article class="t-card reveal" style="--d:160ms">
+        <div class="t-top">
+          <div class="t-stars" role="img" aria-label="5 out of 5 stars, sample rating"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg></div>
+          <span class="t-mark" aria-hidden="true">“</span>
+        </div>
+        <blockquote class="t-quote">“As a working graduate I needed mornings and honest timings. The 8 am Bank batch started on the dot, and the doubt desk never rushed me at 5 pm. I finally had a routine I could keep.”</blockquote>
+        <div class="t-person"><span class="t-avatar" aria-hidden="true">NB</span><div><p class="t-name">Nusrat Bano</p><p class="t-role">Bank PO aspirant · Vijay Nagar, Indore</p></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section faq" id="faq" aria-labelledby="faq-title">
+  <div class="container faq-layout">
+    <div class="faq-intro reveal">
+      <div class="section-head">
+        <p class="eyebrow"><span class="num">08</span><span class="line" aria-hidden="true"></span>FAQ</p>
+        <h2 id="faq-title">Questions we hear at the <em>admission desk.</em></h2>
+      </div>
+      <p class="faq-help">Still unsure? Call the desk at <a href="tel:+919000000000">+91 90000 00000</a> (placeholder number) or send a WhatsApp message. We answer between 8 am and 8 pm, Monday to Saturday.</p>
+    </div>
+    <div class="faq-list reveal">
+      <details class="faq-item" name="faq" open>
+        <summary>Is the first demo class really free?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-answer"><p>Yes — and so are the next two. Sit in on three consecutive classes of any running batch, borrow our notes for the day and speak to the teacher after class. There is no card, no registration fee and no obligation to join. Call or WhatsApp the desk to hold a chair; we keep two demo seats per batch.</p></div>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary>How big is a batch, really?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-answer"><p>24 students is the hard ceiling for SSC, Banking and MP Police batches; MPPSC batches stop at 20. When a batch fills, we open a new one or offer you the next start date — we do not add chairs at the back. Attendance is taken every day, and two subject teachers staff the 5–7 pm doubt desk.</p></div>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary>Do you teach in Hindi or English?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-answer"><p>Both, in every batch. Concepts are explained in whichever language makes the point clearer, and students can ask or answer in either. MPPSC notes and current-affairs briefs are bilingual; SSC and Banking practice is in English with Hindi support wherever it is needed.</p></div>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary>What if I miss a class or two?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-answer"><p>Tell your mentor before the class or on the same day. You get the day’s recap sheet and a 15-minute catch-up slot at the doubt desk before the next class. If you miss more than three classes in a month, your mentor calls you — and your parents — to fix the schedule, not to lecture you.</p></div>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary>Are the results, toppers and testimonials on this page real?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-answer"><p>No. This is a sample demo website. Aarohan Career Academy is a fictional institute, and every name, fee, result, topper profile and testimonial here is illustrative content created to show how the site would look. The form at the bottom validates and confirms on-screen only — it sends nothing and books nothing.</p></div>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary>Can I pay the fee in instalments?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-answer"><p>Yes. Pay 40% to reserve your seat, then two equal instalments by week six and week twelve. There is no registration fee and no separate material charge. If you need a different schedule, speak to us before the batch starts — we would rather make a plan than have you drop out.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT ============ -->
+<section class="section visit" id="visit" aria-labelledby="visit-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="num">09</span><span class="line" aria-hidden="true"></span>Visit us</p>
+      <div class="heading-row">
+        <h2 id="visit-title">Come see a class before you <em>commit to one.</em></h2>
+        <p class="section-intro">Walk in during desk hours for a tour, or book a demo and sit through a real session. Our classroom is on the second floor, with a quiet study room next door and parking in the lane behind the building.</p>
+      </div>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-info">
+        <div class="visit-block reveal">
+          <h3><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>The classroom</h3>
+          <address>2nd Floor, Shreeji Arcade,<br>Scheme No. 54, Vijay Nagar,<br>Indore, Madhya Pradesh 452010</address>
+          <p>Landmark: 250 m from Vijay Nagar Square, on the road towards Scheme 54. Look for the marigold shutter on the ground floor; the academy entrance is from the side lane.</p>
+        </div>
+        <div class="visit-block reveal" style="--d:70ms">
+          <h3><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Desk hours</h3>
+          <dl class="visit-hours">
+            <div><dt>Monday–Saturday</dt><dd>8:00 am–8:00 pm</dd></div>
+            <div><dt>Sunday</dt><dd>10:00 am–2:00 pm <br>(mocks &amp; parent meetings only)</dd></div>
+            <div><dt>Doubt desk</dt><dd>5:00–7:00 pm, Mon–Sat</dd></div>
+          </dl>
+        </div>
+        <div class="visit-actions reveal" style="--d:140ms">
+          <a class="btn btn-primary" href="tel:+919000000000"><svg class="icon" aria-hidden="true" style="transform:none"><use href="#i-phone"/></svg> +91 90000 00000</a>
+          <a class="btn btn-outline" href="https://wa.me/919000000000?text=Hi%20Aarohan%2C%20I%27d%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" style="transform:none;fill:currentColor;stroke:none"><use href="#i-whatsapp"/></svg> WhatsApp the desk</a>
+        </div>
+        <p class="visit-note reveal">Placeholder contact details — this is a demo. The address, map and phone number are fictional.</p>
+      </div>
+      <figure class="map-card reveal" style="--d:100ms">
+        <div class="map-frame">
+          <svg class="map-svg" viewBox="0 0 640 480" role="img" aria-labelledby="map-title map-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="map-title">Stylised locator map for Aarohan Career Academy, Vijay Nagar, Indore</title>
+            <desc id="map-desc">An illustrative, not-to-scale map showing the academy in Scheme No. 54, north of Scheme No. 54 road and east of Vijay Nagar Main Road, a short walk from Vijay Nagar Square on AB Road.</desc>
+            <defs>
+              <pattern id="mapHatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <rect width="9" height="9" fill="#ecdfc5"/>
+                <line x1="0" y1="0" x2="0" y2="9" stroke="#141b3d" stroke-opacity=".08" stroke-width="1.4"/>
+              </pattern>
+            </defs>
+            <rect width="640" height="480" fill="#f4ead3"/>
+            <g stroke="#d8c7a5" stroke-width="1.5">
+              <rect x="28" y="28" width="140" height="80" rx="10" fill="#ecdfc5"/>
+              <rect x="28" y="122" width="140" height="100" rx="10" fill="url(#mapHatch)"/>
+              <rect x="480" y="92" width="132" height="104" rx="10" fill="#ecdfc5"/>
+              <rect x="28" y="296" width="140" height="84" rx="10" fill="url(#mapHatch)"/>
+              <rect x="238" y="286" width="150" height="62" rx="10" fill="#ecdfc5"/>
+            </g>
+            <!-- community park -->
+            <rect x="470" y="286" width="140" height="84" rx="14" fill="#d7dbbd" stroke="#bcc4a0" stroke-width="1.5"/>
+            <g fill="#b6c196">
+              <circle cx="496" cy="310" r="9"/><circle cx="521" cy="334" r="10"/><circle cx="573" cy="304" r="8"/><circle cx="583" cy="328" r="9"/><circle cx="548" cy="314" r="6"/>
+            </g>
+            <text x="540" y="362" text-anchor="middle" class="map-small">PARK</text>
+            <!-- roads: casings, fills, centre lines -->
+            <g fill="none" stroke-linecap="round">
+              <path d="M-20 250H660" stroke="#d3c09b" stroke-width="42"/>
+              <path d="M200 -20V500" stroke="#d3c09b" stroke-width="42"/>
+              <path d="M-30 476L670 405" stroke="#d3c09b" stroke-width="50"/>
+              <path d="M-20 250H660" stroke="#fffaf0" stroke-width="34"/>
+              <path d="M200 -20V500" stroke="#fffaf0" stroke-width="34"/>
+              <path d="M-30 476L670 405" stroke="#fffaf0" stroke-width="42"/>
+            </g>
+            <path d="M-20 250H660" fill="none" stroke="#e6d5b4" stroke-width="1.6" stroke-dasharray="10 9"/>
+            <path d="M200 -20V500" fill="none" stroke="#e6d5b4" stroke-width="1.6" stroke-dasharray="10 9"/>
+            <path d="M-30 476L670 405" fill="none" stroke="#f5a524" stroke-width="2.6" stroke-dasharray="14 10"/>
+            <!-- road labels -->
+            <text x="26" y="257" class="map-road">Scheme No. 54</text>
+            <text x="200" y="350" text-anchor="middle" transform="rotate(-90 200 350)" class="map-road">Vijay Nagar Rd</text>
+            <text x="470" y="428" transform="rotate(-5.9 470 428)" class="map-road">AB Road</text>
+            <!-- academy building -->
+            <g>
+              <rect x="295" y="124" width="160" height="78" rx="8" fill="#fbf6ec" stroke="#141b3d" stroke-width="2.5"/>
+              <path d="M295 146h160" stroke="#f5a524" stroke-width="7"/>
+              <rect x="309" y="160" width="26" height="26" rx="3" fill="#141b3d" opacity=".12"/>
+              <rect x="345" y="160" width="26" height="26" rx="3" fill="#141b3d" opacity=".12"/>
+              <rect x="381" y="160" width="26" height="26" rx="3" fill="#141b3d" opacity=".12"/>
+              <rect x="419" y="158" width="22" height="44" rx="2" fill="#141b3d"/>
+              <circle cx="425" cy="137" r="3" fill="#141b3d"/>
+            </g>
+            <!-- sample pin + label -->
+            <ellipse class="map-pulse" cx="375" cy="124" rx="24" ry="9" fill="none" stroke="#f5a524" stroke-width="2.5"/>
+            <g>
+              <rect x="218" y="8" width="314" height="68" rx="12" fill="#141b3d"/>
+              <path d="M366 76h18l-9 11z" fill="#141b3d"/>
+              <text x="375" y="37" text-anchor="middle" class="map-pin-title">Aarohan Career Academy</text>
+              <text x="375" y="59" text-anchor="middle" class="map-pin-sub">2nd Floor, Shreeji Arcade</text>
+            </g>
+            <path d="M375 126c-3.8-7.2-16-16.4-16-28.5 0-9.2 7.2-16.5 16-16.5s16 7.3 16 16.5c0 12.1-12.2 21.3-16 28.5Z" fill="#f5a524" stroke="#141b3d" stroke-width="2.4" stroke-linejoin="round"/>
+            <circle cx="375" cy="97.5" r="5" fill="#141b3d"/>
+            <!-- Vijay Nagar Square marker -->
+            <circle cx="200" cy="450" r="7" fill="#fbf6ec" stroke="#141b3d" stroke-width="2.5"/>
+            <circle cx="200" cy="450" r="2.5" fill="#f5a524"/>
+            <text x="184" y="447" text-anchor="end" class="map-label">Vijay Nagar Square</text>
+            <!-- compass -->
+            <g>
+              <circle cx="602" cy="38" r="21" fill="#fbf6ec" stroke="#d8c7a5" stroke-width="1.5"/>
+              <path d="M602 23l7 21-7-5-7 5z" fill="#f5a524" stroke="#141b3d" stroke-width="1.5" stroke-linejoin="round"/>
+              <text x="602" y="14" text-anchor="middle" class="map-compass">N</text>
+            </g>
+          </svg>
+        </div>
+        <figcaption><span>Stylised locator map</span><span>Illustrative · not to scale</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT / DEMO FORM ============ -->
+<section class="section contact dark" id="demo" aria-labelledby="demo-title">
+  <div class="container contact-grid">
+    <div class="contact-copy reveal">
+      <div class="section-head">
+        <p class="eyebrow"><span class="num">10</span><span class="line" aria-hidden="true"></span>Book a free demo class</p>
+        <h2 id="demo-title">Come sit in on a class. <em>Bring your questions.</em></h2>
+        <p class="section-intro">Tell us which exam you are preparing for and when you would like to visit. We will keep a chair, a notebook and a seat at the back of the room for you.</p>
+      </div>
+      <ol class="next-steps">
+        <li><span class="n" aria-hidden="true">1</span><div><strong>Pick a batch and a time.</strong><span>Any running batch; we keep two demo seats per class.</span></div></li>
+        <li><span class="n" aria-hidden="true">2</span><div><strong>We confirm your seat.</strong><span>A two-minute call or WhatsApp message with the room and the teacher’s name.</span></div></li>
+        <li><span class="n" aria-hidden="true">3</span><div><strong>Attend three classes free.</strong><span>Then decide whether to join. No card details, no pressure.</span></div></li>
+      </ol>
+      <div class="demo-notice">
+        <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+        <p><strong>Demo mode:</strong> the form below checks your details and shows a confirmation on-screen. Nothing is sent, stored or booked, and no one will contact you.</p>
+      </div>
+      <div class="contact-direct">
+        <a href="tel:+919000000000"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> +91 90000 00000</a>
+        <a href="mailto:hello@aarohan.example"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> hello@aarohan.example</a>
+        <a href="https://wa.me/919000000000?text=Hi%20Aarohan%2C%20I%27d%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" style="fill:currentColor;stroke:none"><use href="#i-whatsapp"/></svg> WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="form-card reveal" style="--d:100ms">
+      <form id="demo-form" novalidate>
+        <div class="form-head">
+          <span class="form-tag">Demo request · sample</span>
+          <span class="form-time">Takes about 40 seconds</span>
+        </div>
+        <h3>Book your free demo class</h3>
+        <p class="form-sub">Fields marked with an asterisk (*) are required. This is a demo form — it will not send or store anything.</p>
+        <div class="form-grid">
+          <div class="field">
+            <label for="name">Full name *</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="e.g. Ananya Sharma" maxlength="60" required aria-required="true" aria-describedby="name-error">
+            <p class="field-error" id="name-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="phone">Phone number *</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="e.g. 98765 43210" maxlength="20" required aria-required="true" aria-describedby="phone-error">
+            <p class="field-error" id="phone-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="exam">Class / exam *</label>
+            <div class="select-wrap">
+              <select id="exam" name="exam" required aria-required="true" aria-describedby="exam-error">
+                <option value="" selected disabled>Choose your exam</option>
+                <option value="SSC CGL + CHSL">SSC CGL + CHSL</option>
+                <option value="Bank PO + Clerk">Bank PO + Clerk</option>
+                <option value="MPPSC Foundation">MPPSC Foundation</option>
+                <option value="MP Police Constable">MP Police Constable</option>
+                <option value="Not sure yet">Not sure yet — help me choose</option>
+              </select>
+            </div>
+            <p class="field-error" id="exam-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="batch">Preferred batch *</label>
+            <div class="select-wrap">
+              <select id="batch" name="batch" required aria-required="true" aria-describedby="batch-error">
+                <option value="" selected disabled>Choose a batch time</option>
+                <option value="Morning · 8:00–10:30 am">Morning · 8:00–10:30 am</option>
+                <option value="Afternoon · 4:30–7:00 pm">Afternoon · 4:30–7:00 pm</option>
+                <option value="Evening · 5:30–8:00 pm">Evening · 5:30–8:00 pm</option>
+                <option value="Weekend clinic · Sat 10:00 am">Weekend clinic · Sat 10:00 am</option>
+                <option value="Flexible · call me to decide">Flexible · call me to decide</option>
+              </select>
+            </div>
+            <p class="field-error" id="batch-error" aria-live="polite"></p>
+          </div>
+          <div class="field full">
+            <label for="message">Message <span class="opt">Optional</span></label>
+            <textarea id="message" name="message" rows="3" maxlength="400" placeholder="Anything we should know? Your current class, a subject you find difficult, or a day you cannot visit."></textarea>
+            <p class="field-error" id="message-error" aria-live="polite"></p>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-ink" type="submit">Book my free demo class <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+          <p class="form-fine">By submitting, you agree to be contacted about your demo request. This demo form validates on-screen only — nothing is sent, stored or shared.</p>
+        </div>
+      </form>
+
+      <div class="form-success" id="demo-success" role="region" aria-labelledby="success-heading" hidden>
+        <div class="success-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></div>
+        <span class="form-tag">Demo confirmation · nothing was sent</span>
+        <h3 id="success-heading" tabindex="-1">Thanks, <span id="success-name">there</span>. That worked — <em>as a demo.</em></h3>
+        <p>Your details passed validation, and this is exactly what a confirmation would look like on a live Aarohan site. But because this is a sample demo, <strong>nothing left this page, nothing was saved, and no one will call or message you.</strong></p>
+        <dl class="success-summary">
+          <div><dt>Name</dt><dd id="s-name"></dd></div>
+          <div><dt>Phone</dt><dd id="s-phone"></dd></div>
+          <div><dt>Exam</dt><dd id="s-exam"></dd></div>
+          <div><dt>Preferred batch</dt><dd id="s-batch"></dd></div>
+          <div id="s-note-row"><dt>Message</dt><dd id="s-note"></dd></div>
+        </dl>
+        <p class="form-fine">On a live site, the desk would confirm your demo seat at +91 90000 00000 within one working day. Feel free to try the form again with different details.</p>
+        <button class="btn btn-ink" type="button" id="demo-reset">Book another demo <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="Aarohan Career Academy — back to top">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-logo"/></svg>
+          <span class="brand-text"><span class="brand-name">Aarohan</span><span class="brand-sub">Career Academy</span></span>
+        </a>
+        <p>A small-batch SSC, Banking and MPPSC coaching academy in Vijay Nagar, Indore. Fictional institute, real attention to detail — built as a sample demo.</p>
+        <span class="footer-chip">Sample demo site</span>
+      </div>
+      <nav class="footer-col" aria-label="Quick links">
+        <h3>Explore</h3>
+        <ul role="list">
+          <li><a href="#why">Why Aarohan</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#method">How we teach</a></li>
+          <li><a href="#results">Sample results</a></li>
+          <li><a href="#faculty">Faculty</a></li>
+          <li><a href="#fees">Fees &amp; batches</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="More links">
+        <h3>More</h3>
+        <ul role="list">
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#visit">Visit us</a></li>
+          <li><a href="#demo">Book a free demo</a></li>
+          <li><a href="https://wa.me/919000000000?text=Hi%20Aarohan%2C%20I%27d%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener noreferrer">WhatsApp the desk</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h3>Visit or call</h3>
+        <address>2nd Floor, Shreeji Arcade,<br>Scheme No. 54, Vijay Nagar,<br>Indore, Madhya Pradesh 452010</address>
+        <p><a href="tel:+919000000000">+91 90000 00000</a><br><a href="mailto:hello@aarohan.example">hello@aarohan.example</a></p>
+        <p>Mon–Sat: 8:00 am–8:00 pm<br>Sunday: 10:00 am–2:00 pm (mocks &amp; parent meetings)</p>
+      </div>
+    </div>
+    <p class="footer-disclaimer"><strong>Sample demo notice:</strong> Aarohan Career Academy is a fictional institute created to demonstrate a website design. Names, faculty profiles, results, toppers, fees, testimonials, addresses and contact details on this page are illustrative placeholder content — not real claims or offers. The demo form validates on-screen only and does not send, store or share anything. Phone, email and WhatsApp links use placeholder details.</p>
+    <div class="footer-bottom">
+      <span>© 2026 Aarohan Career Academy (sample)</span>
+      <span>SAMPLE DEMO SITE · Built by SiteIn48</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ FLOATING WHATSAPP ============ -->
+<a class="wa-float" href="https://wa.me/919000000000?text=Hi%20Aarohan%2C%20I%27d%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener noreferrer" aria-label="Chat with Aarohan Career Academy on WhatsApp — placeholder demo number, opens in a new tab">
+  <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+  <span class="wa-label">WhatsApp us</span>
+</a>
+
+<script>
+(function () {
+  'use strict';
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- Header shadow on scroll ---------- */
+  var header = document.getElementById('site-header');
+  function updateHeader() {
+    if (header) header.classList.toggle('scrolled', window.scrollY > 6);
+  }
+  updateHeader();
+  window.addEventListener('scroll', updateHeader, { passive: true });
+
+  /* ---------- Mobile menu ---------- */
+  var menuBtn = document.querySelector('.menu-btn');
+  var panel = document.getElementById('mobile-menu');
+  function setMenu(open) {
+    if (!menuBtn || !panel) return;
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    panel.classList.toggle('open', open);
+    panel.setAttribute('aria-hidden', String(!open));
+    document.body.classList.toggle('menu-open', open);
+  }
+  if (menuBtn && panel) {
+    menuBtn.addEventListener('click', function () {
+      var open = menuBtn.getAttribute('aria-expanded') !== 'true';
+      setMenu(open);
+      if (open) {
+        var firstLink = panel.querySelector('a');
+        window.setTimeout(function () {
+          if (firstLink && menuBtn.getAttribute('aria-expanded') === 'true') firstLink.focus({ preventScroll: true });
+        }, 40);
+      }
+    });
+    panel.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () { setMenu(false); });
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && menuBtn.getAttribute('aria-expanded') === 'true') {
+        setMenu(false);
+        menuBtn.focus();
+      }
+    });
+    document.addEventListener('click', function (event) {
+      if (menuBtn.getAttribute('aria-expanded') === 'true' && !panel.contains(event.target) && !menuBtn.contains(event.target)) {
+        setMenu(false);
+      }
+    });
+    var desktopQuery = window.matchMedia('(min-width: 981px)');
+    var onBreakpoint = function () { if (desktopQuery.matches) setMenu(false); };
+    if (desktopQuery.addEventListener) desktopQuery.addEventListener('change', onBreakpoint);
+    else if (desktopQuery.addListener) desktopQuery.addListener(onBreakpoint);
+  }
+
+  /* ---------- Reveal on scroll (content stays visible if JS/IO is unavailable) ---------- */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  function finishReveal(el) { el.classList.remove('pre'); }
+  if (reduceMotion || !('IntersectionObserver' in window)) {
+    reveals.forEach(function (el) { el.classList.add('in'); });
+  } else {
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var el = entry.target;
+        revealObserver.unobserve(el);
+        if (el.classList.contains('in')) return;
+        el.classList.add('pre');
+        void el.offsetWidth;
+        requestAnimationFrame(function () {
+          el.classList.add('in');
+          var cleaned = false;
+          var clean = function () { if (!cleaned) { cleaned = true; finishReveal(el); } };
+          el.addEventListener('transitionend', clean, { once: true });
+          window.setTimeout(clean, 1200);
+        });
+      });
+    }, { rootMargin: '0px 0px -7% 0px', threshold: 0.01 });
+    reveals.forEach(function (el) { revealObserver.observe(el); });
+  }
+
+  /* ---------- Course links prefill the exam select ---------- */
+  var examSelect = document.getElementById('exam');
+  document.querySelectorAll('[data-exam]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      if (!examSelect) return;
+      var wanted = link.getAttribute('data-exam');
+      for (var i = 0; i < examSelect.options.length; i += 1) {
+        if (examSelect.options[i].value === wanted) {
+          examSelect.value = wanted;
+          examSelect.dispatchEvent(new Event('change', { bubbles: true }));
+          break;
+        }
+      }
+    });
+  });
+
+  /* ---------- Demo form validation + inline success state ---------- */
+  var form = document.getElementById('demo-form');
+  var success = document.getElementById('demo-success');
+  var resetBtn = document.getElementById('demo-reset');
+  if (form && success) {
+    var controls = {
+      name: form.elements.namedItem('name'),
+      phone: form.elements.namedItem('phone'),
+      exam: form.elements.namedItem('exam'),
+      batch: form.elements.namedItem('batch'),
+      message: form.elements.namedItem('message')
+    };
+    var order = ['name', 'phone', 'exam', 'batch', 'message'];
+
+    var validators = {
+      name: function (value) {
+        var v = value.trim();
+        if (v.length < 2) return 'Please enter your name (at least 2 characters).';
+        if (v.length > 60) return 'Please keep your name under 60 characters.';
+        return '';
+      },
+      phone: function (value) {
+        if (/[a-zA-Z]/.test(value)) return 'Please enter a 10-digit Indian mobile number, e.g. 98765 43210.';
+        var digits = value.replace(/\D/g, '');
+        var local = digits;
+        if (digits.length === 12 && digits.indexOf('91') === 0) local = digits.slice(2);
+        else if (digits.length === 11 && digits.charAt(0) === '0') local = digits.slice(1);
+        if (!/^[6-9]\d{9}$/.test(local)) return 'Please enter a 10-digit Indian mobile number starting with 6–9.';
+        return '';
+      },
+      exam: function (value) { return value ? '' : 'Please choose the exam you are preparing for.'; },
+      batch: function (value) { return value ? '' : 'Pick a preferred batch time so we can plan your demo.'; },
+      message: function (value) { return value.length > 400 ? 'Please keep your message under 400 characters.' : ''; }
+    };
+
+    function wrapOf(el) { return el.closest('.field'); }
+    function errorOf(el) { return document.getElementById(el.id + '-error'); }
+
+    function validateField(el) {
+      if (!el) return true;
+      var message = validators[el.name](el.value);
+      var wrap = wrapOf(el);
+      var errorEl = errorOf(el);
+      if (message) {
+        if (wrap) wrap.classList.add('invalid');
+        el.setAttribute('aria-invalid', 'true');
+        if (errorEl) errorEl.textContent = message;
+        return false;
+      }
+      if (wrap) wrap.classList.remove('invalid');
+      el.removeAttribute('aria-invalid');
+      if (errorEl) errorEl.textContent = '';
+      return true;
+    }
+
+    order.forEach(function (key) {
+      var el = controls[key];
+      if (!el) return;
+      var eventName = el.tagName === 'SELECT' ? 'change' : 'input';
+      el.addEventListener(eventName, function () {
+        if (form.dataset.tried === 'true') validateField(el);
+      });
+      el.addEventListener('blur', function () {
+        if (form.dataset.tried === 'true') validateField(el);
+      });
+    });
+
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      form.dataset.tried = 'true';
+      var firstInvalid = null;
+      order.forEach(function (key) {
+        var el = controls[key];
+        var ok = validateField(el);
+        if (!ok && !firstInvalid) firstInvalid = el;
+      });
+      if (firstInvalid) {
+        firstInvalid.focus();
+        return;
+      }
+
+      var data = {
+        name: controls.name.value.trim(),
+        phone: controls.phone.value.trim(),
+        exam: controls.exam.value,
+        batch: controls.batch.value,
+        message: controls.message.value.trim()
+      };
+      document.getElementById('success-name').textContent = data.name.split(/\s+/)[0];
+      document.getElementById('s-name').textContent = data.name;
+      document.getElementById('s-phone').textContent = data.phone;
+      document.getElementById('s-exam').textContent = data.exam;
+      document.getElementById('s-batch').textContent = data.batch;
+      var noteRow = document.getElementById('s-note-row');
+      if (data.message) {
+        noteRow.hidden = false;
+        document.getElementById('s-note').textContent = data.message;
+      } else {
+        noteRow.hidden = true;
+        document.getElementById('s-note').textContent = '';
+      }
+
+      form.hidden = true;
+      success.hidden = false;
+      var heading = document.getElementById('success-heading');
+      success.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
+      if (heading) heading.focus({ preventScroll: true });
+    });
+
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function () {
+        form.reset();
+        form.dataset.tried = 'false';
+        order.forEach(function (key) {
+          var el = controls[key];
+          if (!el) return;
+          var wrap = wrapOf(el);
+          if (wrap) wrap.classList.remove('invalid');
+          el.removeAttribute('aria-invalid');
+          var errorEl = errorOf(el);
+          if (errorEl) errorEl.textContent = '';
+        });
+        success.hidden = true;
+        form.hidden = false;
+        form.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
+        if (controls.name) controls.name.focus({ preventScroll: true });
+      });
+    }
+  }
+})();
+</script>
+</body>
+</html>
